@@ -47,6 +47,19 @@
     "organizations": []
   },
   {
+    "date": "1985-06",
+    "slug": "kanagawa-police-ogata-yasuo-wiretapping",
+    "title": "神奈川県警警備部公安一課が共産党国際部長の緒方靖夫宅の電話を盗聴した",
+    "people": [
+      "中山好雄",
+      "緒方靖夫"
+    ],
+    "organizations": [
+      "神奈川県警",
+      "日本共産党"
+    ]
+  },
+  {
     "date": "1989",
     "slug": "takaichi-civil-service-exam-claim",
     "title": "高市早苗が国家公務員上級試験の合格を蹴って松下政経塾に入ったとする経歴に官報との食い違いを指摘された",
@@ -94,6 +107,15 @@
     "organizations": [
       "在日米軍"
     ]
+  },
+  {
+    "date": "1996-12-13",
+    "slug": "watanabe-senro-kanagawa-police-stimulant-coverup",
+    "title": "渡辺泉郎（神奈川県警本部長）が警部補の覚醒剤使用を事件化せず組織ぐるみで隠蔽させた",
+    "people": [
+      "渡辺泉郎"
+    ],
+    "organizations": []
   },
   {
     "date": "1998",
@@ -213,6 +235,18 @@
       "プーチン"
     ],
     "organizations": []
+  },
+  {
+    "date": "2004-03",
+    "slug": "tokyo-mpd-public-security-horikoshi-case",
+    "title": "警視庁公安部が休日に赤旗号外を配った社会保険事務所職員の堀越明男を延べ171人で尾行・撮影し国家公務員法違反容疑で逮捕した",
+    "people": [
+      "奥村萬壽雄",
+      "堀越明男"
+    ],
+    "organizations": [
+      "警視庁公安部"
+    ]
   },
   {
     "date": "2004-08-13",
@@ -525,6 +559,16 @@
     "organizations": []
   },
   {
+    "date": "2010-03-30",
+    "slug": "aoki-goro-kunimatsu-shooting-aum-announcement",
+    "title": "青木五郎（警視庁公安部長）が長官狙撃事件の時効成立時に証拠のないままオウム真理教の組織的テロと発表した",
+    "people": [
+      "青木五郎",
+      "池田克彦"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2010-04",
     "slug": "inada-unification-church-event-2010",
     "title": "稲田朋美が世界平和女性連合の春のつどいに出席した（2010年4月）",
@@ -539,6 +583,15 @@
     "title": "野中広務が官房長官時代に機密費を政治評論家らに盆暮れ500万円ずつ届けていたと証言した",
     "people": [
       "野中広務"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2010-04",
+    "slug": "shimizu-iwao-atsugi-police-forced-overtime",
+    "title": "清水岩雄（神奈川県警厚木署長）が当直中の事件受理が10件を超えたら当直者全員に残業させる罰を課した",
+    "people": [
+      "清水岩雄"
     ],
     "organizations": []
   },
@@ -561,6 +614,26 @@
     "organizations": []
   },
   {
+    "date": "2010-05-25",
+    "slug": "aichi-police-okazaki-library-librahack-arrest",
+    "title": "愛知県警が岡崎市立中央図書館のサイトに自作プログラムでアクセスした男性を業務妨害の疑いで逮捕した",
+    "people": [
+      "河辺有二"
+    ],
+    "organizations": [
+      "愛知県警"
+    ]
+  },
+  {
+    "date": "2010-08-18",
+    "slug": "yoshida-sumio-shinsekai-harboring",
+    "title": "吉田澄雄（元神奈川県警警視）が霊感商法の神世界グループの教祖を逮捕状が出ていると知りながらかくまった",
+    "people": [
+      "吉田澄雄"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2010-09-07",
     "slug": "suzuki-muneo-bribery-conviction",
     "title": "鈴木宗男が斡旋収賄罪で逮捕され実刑判決を受けた",
@@ -570,6 +643,17 @@
     "organizations": []
   },
   {
+    "date": "2010-10",
+    "slug": "tokyo-mpd-international-terrorism-data-leak",
+    "title": "警視庁公安部外事3課がイスラム教徒の個人情報を含む国際テロ捜査資料をインターネット上に流出させた",
+    "people": [
+      "池田克彦"
+    ],
+    "organizations": [
+      "警視庁公安部"
+    ]
+  },
+  {
     "date": "2010-12-01",
     "slug": "inada-tomomi-chi-wo-nagasu-kakugo",
     "title": "稲田朋美が集会で「自分の国を守るためには血を流す覚悟をしなければなりません」と演説した",
@@ -577,6 +661,17 @@
       "稲田朋美"
     ],
     "organizations": []
+  },
+  {
+    "date": "2010-12-27",
+    "slug": "kanagawa-police-slush-fund-1-14-billion",
+    "title": "神奈川県警が全54署と本部で業者への架空発注による預けなど約11億4千万円の不正経理を続けた",
+    "people": [
+      "田端智明"
+    ],
+    "organizations": [
+      "神奈川県警"
+    ]
   },
   {
     "date": "2011-01",
@@ -644,6 +739,17 @@
     "organizations": []
   },
   {
+    "date": "2011-06",
+    "slug": "kanagawa-police-zushi-stalker-address-read-aloud",
+    "title": "神奈川県警逗子署がストーカー加害者の逮捕時に被害女性の結婚後の名字と転居先を読み上げた",
+    "people": [
+      "久我英一"
+    ],
+    "organizations": [
+      "神奈川県警"
+    ]
+  },
+  {
     "date": "2011-06-03",
     "slug": "hashimoto-toru-kimigayo-ordinance",
     "title": "橋下徹が大阪府の公立学校教職員に君が代斉唱時の起立斉唱を義務付ける条例を制定した",
@@ -685,6 +791,15 @@
     "title": "野田佳彦が財務相として終戦の日に「A級戦犯は戦争犯罪人ではない」との見解を改めて表明した",
     "people": [
       "野田佳彦"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2011-09",
+    "slug": "nakata-masahiko-fabricated-bicycle-theft-arrest",
+    "title": "仲田正彦（神奈川県警中原署）が知人に自転車を盗ませて架空の窃盗事件を検挙したとする虚偽の公文書を作成した",
+    "people": [
+      "仲田正彦"
     ],
     "organizations": []
   },
@@ -790,6 +905,16 @@
     "organizations": []
   },
   {
+    "date": "2012-03-11",
+    "slug": "mori-katsunobu-arakawa-yoshikazu-yamato-police-harassment",
+    "title": "森克演と荒川好和（神奈川県警大和署）が後輩の女性警察官に服を脱ぐよう強要しキスをした",
+    "people": [
+      "荒川好和",
+      "森克演"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2012-04-16",
     "slug": "inada-tomomi-kokumin-no-seikatsu-hatsugen",
     "title": "稲田朋美が講演で「国民の生活が大事なんて政治はですね、私は間違っていると思います」「世界中で日本だけが道義大国を目指す資格があるんです」と発言した",
@@ -853,6 +978,17 @@
     "organizations": []
   },
   {
+    "date": "2012-07-01",
+    "slug": "kanagawa-police-pc-remote-control-false-arrest",
+    "title": "神奈川県警がPC遠隔操作ウイルスによる小学校襲撃予告で大学生を誤認逮捕し自白を促した",
+    "people": [
+      "久我英一"
+    ],
+    "organizations": [
+      "神奈川県警"
+    ]
+  },
+  {
     "date": "2012-07-02",
     "slug": "ikeshita-suguru-kagu-koie-seikatsuhi",
     "title": "池下卓（維新・大阪府議）が初当選時に本革のいすや机の購入費の9割を政務活動費から支出した",
@@ -898,6 +1034,28 @@
     "organizations": []
   },
   {
+    "date": "2012-08-26",
+    "slug": "osaka-police-pc-remote-control-false-arrest",
+    "title": "大阪府警がPC遠隔操作ウイルスによる大阪市サイトへの殺人予告でアニメ演出家を誤認逮捕した",
+    "people": [
+      "坂口正芳"
+    ],
+    "organizations": [
+      "大阪府警"
+    ]
+  },
+  {
+    "date": "2012-09-01",
+    "slug": "tokyo-police-pc-remote-control-false-arrest",
+    "title": "警視庁がPC遠隔操作ウイルスによる幼稚園への襲撃予告で福岡の男性をアリバイも調べず誤認逮捕した",
+    "people": [
+      "樋口建史"
+    ],
+    "organizations": [
+      "警視庁"
+    ]
+  },
+  {
     "date": "2012-09-02",
     "slug": "noda-donor-occupation-corrections",
     "title": "野田佳彦の資金管理団体が政治資金収支報告書の個人献金者の職業欄を3年分で延べ166人分訂正し「事務的ミス」と説明した",
@@ -923,6 +1081,17 @@
       "野田佳彦"
     ],
     "organizations": []
+  },
+  {
+    "date": "2012-09-14",
+    "slug": "mie-police-pc-remote-control-false-arrest",
+    "title": "三重県警がPC遠隔操作ウイルスによる伊勢神宮爆破予告で男性を誤認逮捕した",
+    "people": [
+      "斉藤実"
+    ],
+    "organizations": [
+      "三重県警"
+    ]
   },
   {
     "date": "2012-09-28",
@@ -1015,6 +1184,15 @@
       "丸川珠代"
     ],
     "organizations": []
+  },
+  {
+    "date": "2013-03-22",
+    "slug": "kanagawa-police-isezaki-106-cases-neglected",
+    "title": "神奈川県警伊勢佐木署が傷害など106件の事件を放置し公訴時効を成立させた",
+    "people": [],
+    "organizations": [
+      "神奈川県警"
+    ]
   },
   {
     "date": "2013-03-28",
@@ -1150,7 +1328,7 @@
   {
     "date": "2013-10-24",
     "slug": "yamamoto-taro-berekuteru-remark-2013",
-    "title": "山本太郎が国会弁当を「ベクレてる」と発言した",
+    "title": "山本太郎が国会弁当を「ベクレてる」と根拠不明の発言をした",
     "people": [
       "山本太郎"
     ],
@@ -1206,7 +1384,7 @@
   {
     "date": "2014",
     "slug": "sato-masahisa-iraq-haken-jisatsu-hatsugen",
-    "title": "佐藤正久（自民）がイラク派遣から帰国後に自殺した自衛隊員28人について「イラクが原因かというと必ずしもそうではない」と発言した",
+    "title": "佐藤正久（自民）がイラク派遣から帰国後に自殺した自衛隊員28人について「イラクが原因かというと必ずしもそうではない」と根拠不明の発言をした",
     "people": [
       "佐藤正久"
     ],
@@ -1221,6 +1399,17 @@
       "橋下徹"
     ],
     "organizations": []
+  },
+  {
+    "date": "2014-01-08",
+    "slug": "kanagawa-police-fujisawa-drunk-accident-concealed",
+    "title": "神奈川県警藤沢署の巡査部長が飲酒が検出された人身事故を単なる人身事故として処理し飲酒検知管を隠した",
+    "people": [
+      "石川正一郎"
+    ],
+    "organizations": [
+      "神奈川県警"
+    ]
   },
   {
     "date": "2014-02-03",
@@ -1565,7 +1754,7 @@
   {
     "date": "2015-06-25",
     "slug": "hyakuta-futenma-residents-self-blame-remark",
-    "title": "百田尚樹が自民党「文化芸術懇話会」で普天間基地周辺住民に「そこを選んで住んだのは誰だ」と発言した",
+    "title": "百田尚樹が自民党「文化芸術懇話会」で普天間基地周辺住民について「そこを選んで住んだのは誰だと言いたい」と発言した",
     "people": [
       "百田尚樹"
     ],
@@ -1843,6 +2032,17 @@
     "organizations": []
   },
   {
+    "date": "2016-07-10",
+    "slug": "ldp-newspaper-ads-on-election-day-2016",
+    "title": "自民党が2016年参院選の投票日当日の朝刊各紙に安倍晋三の顔写真入りの広告を掲載した",
+    "people": [
+      "安倍晋三"
+    ],
+    "organizations": [
+      "自由民主党"
+    ]
+  },
+  {
     "date": "2016-07-15",
     "slug": "nakatani-hiroyuki-senkan-ihan",
     "title": "中谷裕之（維新）の参院選出納責任者が選挙運動の日当支払いを約束したとして公職選挙法違反で逮捕された",
@@ -2113,6 +2313,17 @@
     ]
   },
   {
+    "date": "2017-10-22",
+    "slug": "ldp-newspaper-ads-on-election-day-2017",
+    "title": "自民党が2017年衆院選の投票日当日の朝刊各紙に安倍晋三の顔写真入りの広告を掲載した",
+    "people": [
+      "安倍晋三"
+    ],
+    "organizations": [
+      "自由民主党"
+    ]
+  },
+  {
     "date": "2017-10-25",
     "slug": "aoyama-secretary-harassment-suspension",
     "title": "青山雅幸（立憲）が秘書へのセクハラ疑惑を文春に報じられ党員資格停止処分を受けた",
@@ -2229,6 +2440,18 @@
     "organizations": []
   },
   {
+    "date": "2018-03",
+    "slug": "kanagawa-police-coinhive-case",
+    "title": "神奈川県警が自身のサイトにCoinhiveを設置したウェブデザイナーを不正指令電磁的記録保管の疑いで摘発した",
+    "people": [
+      "斉藤実",
+      "諸井聖也"
+    ],
+    "organizations": [
+      "神奈川県警"
+    ]
+  },
+  {
     "date": "2018-03-30",
     "slug": "kobayashi-yuka-political-funds-fraud-resignation",
     "title": "小林由佳（維新・堺市議）が未配布の議会報告ビラ代など政務活動費約1300万円を不正受給し刑事告発され議員辞職した",
@@ -2237,6 +2460,17 @@
       "黒瀬大"
     ],
     "organizations": []
+  },
+  {
+    "date": "2018-04",
+    "slug": "kanagawa-police-kawasaki-false-search-warrant-report",
+    "title": "神奈川県警川崎署の警部補らが捜索令状の請求のため虚偽の捜査報告書を作成した",
+    "people": [
+      "斉藤実"
+    ],
+    "organizations": [
+      "神奈川県警"
+    ]
   },
   {
     "date": "2018-04-10",
@@ -2544,6 +2778,27 @@
     "organizations": []
   },
   {
+    "date": "2019-03",
+    "slug": "hyogo-police-alert-loop-url-raids",
+    "title": "兵庫県警が無限にアラートが出るページのURLを掲示板に書き込んだ女子中学生と男性2人を家宅捜索した",
+    "people": [
+      "西川直哉"
+    ],
+    "organizations": [
+      "兵庫県警"
+    ]
+  },
+  {
+    "date": "2019-03-10",
+    "slug": "kato-satoshi-body-transport-bribery",
+    "title": "加藤聖（神奈川県警大和署）が遺体搬送を葬祭業者に回す見返りに現金や商品券約195万円を受け取った",
+    "people": [
+      "加藤聖",
+      "河合博貴"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2019-03-26",
     "slug": "tanaka-atsushi-okinawa-ryoko",
     "title": "田中厚志（維新・松原市議）が市議会本会議を体調不良と偽って欠席し妻と沖縄旅行に出かけた",
@@ -2551,6 +2806,17 @@
       "田中厚志"
     ],
     "organizations": []
+  },
+  {
+    "date": "2019-04-07",
+    "slug": "kanagawa-police-ebina-koban-restraint-death",
+    "title": "神奈川県警海老名署の警察官がさがみ野駅前交番でブラジル国籍の男性を取り押さえ窒息死させた",
+    "people": [
+      "古谷洋一"
+    ],
+    "organizations": [
+      "神奈川県警"
+    ]
   },
   {
     "date": "2019-05-11",
@@ -2744,6 +3010,15 @@
     "organizations": []
   },
   {
+    "date": "2019-10-07",
+    "slug": "kaburagi-noriya-fraud-receiver",
+    "title": "蕪木紀哉（神奈川県警第1交通機動隊）が特殊詐欺の受け子として高齢男性のキャッシュカードを盗んだ",
+    "people": [
+      "蕪木紀哉"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2019-10-16",
     "slug": "takeda-tsuneyasu-omura-reipu-hatsugen-2019",
     "title": "竹田恒泰が大村秀章知事の即位礼参列を日本国がレイプされるに等しいと非難した",
@@ -2846,6 +3121,15 @@
     "organizations": []
   },
   {
+    "date": "2020-01",
+    "slug": "kanagawa-police-2nd-investigation-leak-to-yakuza-2020",
+    "title": "神奈川県警捜査2課の警部補が暴力団関係者に家宅捜索の日付などを事前に漏らした",
+    "people": [],
+    "organizations": [
+      "神奈川県警"
+    ]
+  },
+  {
     "date": "2020-01-06",
     "slug": "cool-japan-fund-shareholder-reinvestment-conflict-interest",
     "title": "クールジャパン機構が出資の3割にあたる196億円を株主企業6社に還流させ利益相反が疑われた",
@@ -2922,6 +3206,15 @@
     "organizations": []
   },
   {
+    "date": "2020-02-14",
+    "slug": "kanagawa-police-traffic-accident-false-statements-44",
+    "title": "神奈川県警の警部補が交通事故44件の捜査で虚偽の供述調書を作成し捜査書類を自宅に持ち帰った",
+    "people": [],
+    "organizations": [
+      "神奈川県警"
+    ]
+  },
+  {
     "date": "2020-02-16",
     "slug": "koizumi-skips-covid-task-force-for-new-year-party",
     "title": "小泉進次郎が新型コロナ対策本部会合を欠席し地元新年会を優先した",
@@ -2929,6 +3222,17 @@
       "小泉進次郎"
     ],
     "organizations": []
+  },
+  {
+    "date": "2020-02-19",
+    "slug": "kanagawa-police-kagacho-protection-death",
+    "title": "神奈川県警加賀町署が頭を打って倒れていた男性を泥酔者として自宅に送り届けて放置し死亡させた",
+    "people": [
+      "大賀真一"
+    ],
+    "organizations": [
+      "神奈川県警"
+    ]
   },
   {
     "date": "2020-02-19",
@@ -2948,6 +3252,23 @@
       "安倍晋三"
     ],
     "organizations": []
+  },
+  {
+    "date": "2020-03",
+    "slug": "tokyo-mpd-public-security-okawara-kakohki-false-arrest",
+    "title": "警視庁公安部が噴霧乾燥器の不正輸出事件を捏造し大川原化工機の社長ら3人を逮捕した",
+    "people": [
+      "斉藤実",
+      "宮園勇人",
+      "新美恭生",
+      "近藤知尚",
+      "大川原正明",
+      "島田順司",
+      "相嶋静夫"
+    ],
+    "organizations": [
+      "警視庁公安部"
+    ]
   },
   {
     "date": "2020-03-08",
@@ -3007,6 +3328,18 @@
     "title": "百田尚樹が生活保護受給者への新型コロナ給付金支給に反対する発言をした",
     "people": [
       "百田尚樹"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2020-03-31",
+    "slug": "tsukabe-takako-okawara-kakohki-indictment",
+    "title": "塚部貴子（東京地検検事）が大川原化工機の社長ら3人を嫌疑のないまま起訴した",
+    "people": [
+      "塚部貴子",
+      "大川原正明",
+      "島田順司",
+      "相嶋静夫"
     ],
     "organizations": []
   },
@@ -3288,7 +3621,7 @@
   {
     "date": "2020-09-18",
     "slug": "inoue-eiji-kasukabe-sabetsu-sonzai-shinai",
-    "title": "井上英治（春日部市議）が市議会でパートナーシップ制度を求める請願に反対し「LGBTへの差別など市内に存在しない」と発言した",
+    "title": "井上英治（春日部市議）が市議会でパートナーシップ制度を求める請願に反対し「LGBTへの差別など市内に存在しない」と根拠不明の発言をした",
     "people": [
       "井上英治"
     ],
@@ -3821,6 +4154,15 @@
     "organizations": []
   },
   {
+    "date": "2021-05-25",
+    "slug": "takahashi-kazuhiro-license-plate-leak-to-yakuza",
+    "title": "高橋一大（神奈川県警暴力団対策課）が稲川会系組幹部の依頼で車のナンバーを照会し所有者の個人情報を漏らした",
+    "people": [
+      "高橋一大"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2021-06",
     "slug": "hirai-takuya-nec-threat-favoritism",
     "title": "平井卓也がNECを「脅しておいた方がいい」と職員に指示しデジタル庁発注事業への親密企業の参加を求めた",
@@ -3848,6 +4190,17 @@
       "福岡憲宏"
     ],
     "organizations": []
+  },
+  {
+    "date": "2021-06-17",
+    "slug": "kanagawa-police-ofuna-officer-defrauded-suspects",
+    "title": "神奈川県警大船署の巡査長が窃盗事件の高齢の容疑者から弁済金名目で現金計18万円をだまし取った",
+    "people": [
+      "山本仁"
+    ],
+    "organizations": [
+      "神奈川県警"
+    ]
   },
   {
     "date": "2021-06-18",
@@ -4507,7 +4860,7 @@
   {
     "date": "2022-06",
     "slug": "ishikawa-nobuo-shizuka-ni-kakushite",
-    "title": "石川信夫（下野市議）が市議会で性的少数者に「できたら静かに隠して生きていただきたい」と発言した",
+    "title": "石川信夫（下野市議）が市議会で性的少数者について「できたら静かに隠して生きていただきたい」と発言した",
     "people": [
       "石川信夫"
     ],
@@ -4528,6 +4881,15 @@
     "title": "神谷宗幣が著書『参政党Q&Aブック 基礎編』で「そもそも、発達障害など存在しません」と記述した",
     "people": [
       "神谷宗幣"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2022-06",
+    "slug": "ueno-jun-license-plate-leak",
+    "title": "上野潤（新潟県警から神奈川県警に出向）が知人の依頼で車のナンバーを照会し所有者の個人情報を漏らした",
+    "people": [
+      "上野潤"
     ],
     "organizations": []
   },
@@ -6460,7 +6822,7 @@
   {
     "date": "2023-11-14",
     "slug": "takatori-shuichi-lgbt-ho-shijiritsu-teimei",
-    "title": "高鳥修一（自民）が保守系会合で内閣支持率や政党支持率が下がった大きな要素はLGBT理解増進法の成立だと述べた",
+    "title": "高鳥修一（自民）が保守系会合で内閣支持率や政党支持率が下がった大きな要素はLGBT理解増進法の成立だと根拠を示さず述べた",
     "people": [
       "高鳥修一"
     ],
@@ -6540,8 +6902,8 @@
   },
   {
     "date": "2023-11-29",
-    "slug": "musk-x-garm-lawsuit-advertiser-boycott",
-    "title": "イーロン・マスクが広告出稿停止企業に暴言を吐きGARMを提訴する",
+    "slug": "musk-dealbook-go-fuck-yourself-advertisers",
+    "title": "イーロン・マスクがDealBook Summitで広告出稿を停止した企業に「くたばれ」と暴言を吐いた",
     "people": [
       "イーロン・マスク"
     ],
@@ -6786,6 +7148,15 @@
       "西田薫"
     ],
     "organizations": []
+  },
+  {
+    "date": "2024-01-18",
+    "slug": "kanagawa-police-seized-dogs-cats-missing",
+    "title": "神奈川県警藤沢北署が動物愛護団体から押収した犬猫約80匹を委託先から持ち去られ行方不明にした",
+    "people": [],
+    "organizations": [
+      "神奈川県警"
+    ]
   },
   {
     "date": "2024-01-18",
@@ -7671,6 +8042,17 @@
   },
   {
     "date": "2024-02",
+    "slug": "kanagawa-police-hiratsuka-false-arrest-stimulant",
+    "title": "神奈川県警平塚署が取調室に前の容疑者が隠した覚醒剤を見落とし別の男性を所持容疑で誤認逮捕した",
+    "people": [
+      "直江利克"
+    ],
+    "organizations": [
+      "神奈川県警"
+    ]
+  },
+  {
+    "date": "2024-02",
     "slug": "matsuzawa-airi-furin",
     "title": "松澤愛里（維新・江東区議）が不倫し東京地裁に認定された",
     "people": [
@@ -8278,6 +8660,17 @@
     "organizations": []
   },
   {
+    "date": "2024-05-24",
+    "slug": "kanagawa-police-yokosuka-officer-7-million-fraud",
+    "title": "神奈川県警横須賀署の巡査長が駐在所管内の住民の通帳を預かり偽造書類で郵便局から700万円を引き出した",
+    "people": [
+      "直江利克"
+    ],
+    "organizations": [
+      "神奈川県警"
+    ]
+  },
+  {
     "date": "2024-05-26",
     "slug": "clayton-yomitan-sexual-assault",
     "title": "ジャメル・クレイトン（米海兵隊員）が読谷村で女性に性的暴行を加え懲役7年の判決を受けた",
@@ -8518,6 +8911,16 @@
     "title": "斎藤元彦が視察先でカニや革ジャンなどの贈答品をおねだりしていたと職員アンケートで判明した",
     "people": [
       "斎藤元彦"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2024-08-06",
+    "slug": "musk-x-garm-lawsuit-advertiser-boycott",
+    "title": "イーロン・マスクのX社が広告出稿を控えた広告主と業界団体GARMを反トラスト法違反で提訴した",
+    "people": [
+      "イーロン・マスク",
+      "リンダ・ヤッカリーノ"
     ],
     "organizations": []
   },
@@ -8805,12 +9208,23 @@
   {
     "date": "2024-10-30",
     "slug": "izumi-fusaho-saito-hihan-shazai",
-    "title": "泉房穂が斎藤元彦への支持はSNS上で作られたものだと投稿した",
+    "title": "泉房穂が斎藤元彦への支持はSNS上で作られたものだと根拠を示さず投稿した",
     "people": [
       "泉房穂",
       "斎藤元彦"
     ],
     "organizations": []
+  },
+  {
+    "date": "2024-11",
+    "slug": "kanagawa-police-sagamihara-minami-theft-from-caller",
+    "title": "神奈川県警相模原南署の巡査部長が110番通報で駆け付けた70代女性宅から2度にわたり現金計16万円余りを盗んだ",
+    "people": [
+      "和田薫"
+    ],
+    "organizations": [
+      "神奈川県警"
+    ]
   },
   {
     "date": "2024-11",
@@ -9135,6 +9549,17 @@
       "馳浩"
     ],
     "organizations": []
+  },
+  {
+    "date": "2025-01-01",
+    "slug": "kanagawa-police-tsukui-koban-gambling",
+    "title": "神奈川県警津久井署の地域課員6人が元日に交番で現金を賭けてトランプをした",
+    "people": [
+      "和田薫"
+    ],
+    "organizations": [
+      "神奈川県警"
+    ]
   },
   {
     "date": "2025-01-03",
@@ -9482,6 +9907,15 @@
   },
   {
     "date": "2025-04",
+    "slug": "matsumoto-takayuki-coercion-with-yakuza",
+    "title": "松本享之（神奈川県警藤沢北署）が暴力団員らと会社役員に社長との面会を迫る現場で見張り役をした",
+    "people": [
+      "松本享之"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2025-04",
     "slug": "trump-lgbtq-youth-suicide-hotline-cut",
     "title": "トランプ政権がLGBTQの若者向けの自殺防止ホットラインへの連邦予算を廃止する方針を示した",
     "people": [
@@ -9538,12 +9972,35 @@
     "organizations": []
   },
   {
+    "date": "2025-04-28",
+    "slug": "kanagawa-police-isezaki-thai-woman-false-arrest",
+    "title": "神奈川県警伊勢佐木署がパスポートを持っていたタイ国籍の女性を旅券不携帯容疑で誤認逮捕した",
+    "people": [
+      "和田薫"
+    ],
+    "organizations": [
+      "神奈川県警"
+    ]
+  },
+  {
     "date": "2025-04-29",
     "slug": "openai-gpt4o-sycophancy-update-rollback",
     "title": "OpenAIがGPT-4oを過度に迎合的にするアップデートを配信し数日で撤回した",
     "people": [],
     "organizations": [
       "OpenAI"
+    ]
+  },
+  {
+    "date": "2025-04-30",
+    "slug": "kanagawa-police-kawasaki-stalker-response-failure",
+    "title": "神奈川県警が川崎市の女性のストーカー被害相談で危険性を過小評価し女性が遺体で見つかるまで有効な捜査をしなかった",
+    "people": [
+      "石崎弘志郎",
+      "和田薫"
+    ],
+    "organizations": [
+      "神奈川県警"
     ]
   },
   {
@@ -9660,6 +10117,17 @@
     "people": [],
     "organizations": [
       "Anthropic"
+    ]
+  },
+  {
+    "date": "2025-05-24",
+    "slug": "kanagawa-police-kawasaki-escape-officer-asleep",
+    "title": "神奈川県警川崎署の警察官が見張り中に居眠りし覚醒剤使用で逮捕した男に取調室から逃げられた",
+    "people": [
+      "和田薫"
+    ],
+    "organizations": [
+      "神奈川県警"
     ]
   },
   {
@@ -10245,8 +10713,19 @@
   },
   {
     "date": "2025-09",
+    "slug": "kanagawa-police-tsukui-expired-inspection-overlooked",
+    "title": "神奈川県警津久井署の巡査部長が車検と自賠責保険の切れた車を認識しながら運転手にそのまま運転させた",
+    "people": [
+      "和田薫"
+    ],
+    "organizations": [
+      "神奈川県警"
+    ]
+  },
+  {
+    "date": "2025-09",
     "slug": "takaichi-foreigner-non-prosecution-interpreter-claim",
-    "title": "高市早苗が「通訳が間に合わず外国人が不起訴になる」と発言した",
+    "title": "高市早苗が「通訳が間に合わず外国人が不起訴になる」と根拠不明の発言をした",
     "people": [
       "高市早苗"
     ],
@@ -10312,7 +10791,7 @@
   {
     "date": "2025-09-12",
     "slug": "wada-keiko-trans-densen-suru",
-    "title": "和田圭子（参政・那覇市議）が市議会でトランスジェンダーの性自認が「伝染する」と発言した",
+    "title": "和田圭子（参政・那覇市議）が市議会でトランスジェンダーの性自認が「伝染する」と根拠不明の発言をした",
     "people": [
       "和田圭子"
     ],
@@ -10330,7 +10809,7 @@
   {
     "date": "2025-09-22",
     "slug": "takaichi-nara-deer-claim",
-    "title": "高市早苗が「外国人観光客が奈良公園のシカを蹴り上げるなど暴行している」と発言した",
+    "title": "高市早苗が「外国人観光客が奈良公園のシカを蹴り上げるなど暴行している」と根拠不明の発言をした",
     "people": [
       "高市早苗"
     ],
@@ -10526,6 +11005,17 @@
       "小泉進次郎"
     ],
     "organizations": []
+  },
+  {
+    "date": "2025-10-23",
+    "slug": "kanagawa-police-kawasaki-leak-to-yakuza-2025",
+    "title": "神奈川県警川崎署の警部補が暴力団組員に薬物事件の捜査情報を漏らした",
+    "people": [
+      "今村剛"
+    ],
+    "organizations": [
+      "神奈川県警"
+    ]
   },
   {
     "date": "2025-10-24",
@@ -11122,15 +11612,6 @@
   },
   {
     "date": "2026-01-08",
-    "slug": "anno-takahiro-asset-report-correction",
-    "title": "安野貴博が資産報告書の株式数記載ミスを訂正し謝罪した",
-    "people": [
-      "安野貴博"
-    ],
-    "organizations": []
-  },
-  {
-    "date": "2026-01-08",
     "slug": "xai-grok-deepfake-paywall-class-action",
     "title": "xAIがGrokの非同意性的ディープフェイク機能を削除せず有料会員限定にし集団訴訟を起こされた",
     "people": [
@@ -11191,6 +11672,20 @@
     "title": "野田佳彦が2001年に国際勝共連合の関係者が開いた後援会「佳勝会」の発会式に出席していたと報じられ「全く覚えていない」と述べた",
     "people": [
       "野田佳彦"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2026-01-26",
+    "slug": "takaichi-demotes-ishiba-cabinet-ministers-on-pr-list-2026",
+    "title": "高市早苗が2026年衆院選の比例名簿で村上誠一郎ら石破内閣の元閣僚3人を前回の1位から下位に冷遇した",
+    "people": [
+      "高市早苗",
+      "麻生太郎",
+      "鈴木俊一",
+      "村上誠一郎",
+      "伊東良孝",
+      "阿部俊子"
     ],
     "organizations": []
   },
@@ -11422,7 +11917,7 @@
   {
     "date": "2026-02-07",
     "slug": "ldp-paid-candidate-videos-as-party-ads-2026-election",
-    "title": "自民党が2026年衆院選の期間中に候補者の顔と名前と選挙区を大写しにした広告動画を「政党広告」として有料配信した",
+    "title": "自民党が2026年衆院選の期間中に候補者の顔と名前と選挙区を大写しにした動画を「政党広告」として有料広告で流した",
     "people": [
       "鷲尾英一郎"
     ],
@@ -11496,6 +11991,17 @@
     "people": [],
     "organizations": [
       "広島弁護士会"
+    ]
+  },
+  {
+    "date": "2026-02-20",
+    "slug": "kanagawa-police-2nd-traffic-unit-false-tickets",
+    "title": "神奈川県警第2交通機動隊が虚偽の交通反則切符や実況見分調書を作成し不適正な取り締まりを続けた",
+    "people": [
+      "和田薫"
+    ],
+    "organizations": [
+      "神奈川県警"
     ]
   },
   {
@@ -11738,7 +12244,7 @@
   {
     "date": "2026-03-18",
     "slug": "hyakuta-henoko-victim-blaming-remark",
-    "title": "百田尚樹が辺野古転覆事故の被害生徒に「自分の意思で乗った」と発言した",
+    "title": "百田尚樹が辺野古転覆事故の被害生徒に関して「自分の意思で乗ったでしょ」と根拠不明の発言をした",
     "people": [
       "百田尚樹"
     ],
@@ -14753,7 +15259,7 @@
   {
     "date": "2026-11-09",
     "slug": "kihara-minoru-takaichi-g7-absence-no-drinking-statement",
-    "title": "木原稔が記者会見で高市早苗はG7欠席当日の会食で「全く飲酒をしておらず」と述べた",
+    "title": "木原稔が記者会見で高市早苗はG7欠席当日の会食で「全く飲酒をしておらず」と根拠を示さず断言した",
     "people": [
       "木原稔",
       "高市早苗"
