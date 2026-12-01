@@ -1,9 +1,8 @@
 name: Post today's events to Twitter
 
 on:
-  schedule:
-    # 12:12 JST = 03:12 UTC
-    - cron: "12 3 * * *"
+  # 毎日 12:00 JST に cron-job.org から GitHub API 経由で起動する（README 参照）。
+  # GitHub Actions の schedule は実行時刻が大きく遅れることがあるため使わない。
   workflow_dispatch: {}
 
 jobs:
