@@ -9,8 +9,9 @@
     uv run post_twitter.py today                  今日（JST）の月日に一致する事件を投稿する
     uv run post_twitter.py new <比較元のコミット>  比較元の events.json になかった slug の事件を投稿する
 
-対象が SUMMARY_THRESHOLD 件以下なら Bluesky と同じ形式（本文＋事件ページの URL＋ハッシュタグ）で1件ずつ、
-それより多ければタイトルを箇条書きにしたまとめ投稿を1件だけ投稿する。
+today は件数によらず Bluesky と同じ形式（本文＋事件ページの URL＋ハッシュタグ）で1件ずつ投稿する。
+new は対象が SUMMARY_THRESHOLD 件以下なら同じく1件ずつ、それより多ければタイトルを箇条書きにした
+まとめ投稿を1件だけ投稿する。
 
 環境変数:
     BUFFER_API_KEY     Buffer の API キー
@@ -48,7 +49,7 @@ URL_WEIGHT = 23
 # 重み 1 で数える文字の範囲（twitter-text v3 の既定設定）。それ以外は重み 2
 LIGHT_RANGES = ((0x0000, 0x10FF), (0x2000, 0x200D), (0x2010, 0x201F), (0x2032, 0x2037))
 URL_PATTERN = re.compile(r"https?://\S+")
-# 対象がこの件数を超えたら、1件ずつではなくまとめ投稿を1件だけ出す
+# new で対象がこの件数を超えたら、1件ずつではなくまとめ投稿を1件だけ出す（today は常に1件ずつ）
 SUMMARY_THRESHOLD = 10
 # 連続投稿がスパムと判定されにくいよう、投稿と投稿の間にこの秒数だけ待つ
 POST_INTERVAL_SECONDS = 60
@@ -123,20 +124,22 @@ def build_summary_post(heading: str, events: list[dict]) -> str:
     return "\n".join(lines + footer)
 
 
-def build_posts(events: list[dict], headline: Callable[[dict, str], str], heading: str) -> list[tuple[str, str]]:
-    """投稿する (ラベル, 投稿文) の一覧。件数が SUMMARY_THRESHOLD を超えたらまとめ投稿1件にする。"""
-    if len(events) > SUMMARY_THRESHOLD:
-        return [(f"まとめ（{len(events)}件）", build_summary_post(heading, events))]
+def build_single_posts(events: list[dict], headline: Callable[[dict, str], str]) -> list[tuple[str, str]]:
+    """投稿する (ラベル, 投稿文) の一覧。1件ずつ個別に投稿する。"""
     return [(e["slug"], build_single_post(e, lambda t, e=e: headline(e, t))) for e in events]
 
 
 def build_today_posts(events: list[dict], today: datetime) -> list[tuple[str, str]]:
-    heading = f"今日（{today.month}月{today.day}日）の出来事（全{len(events)}件）"
-    return build_posts(events, lambda e, t: today_headline(e, today, t), heading)
+    """件数によらず1件ずつ投稿する。"""
+    return build_single_posts(events, lambda e, t: today_headline(e, today, t))
 
 
 def build_new_posts(events: list[dict]) -> list[tuple[str, str]]:
-    return build_posts(events, lambda e, t: new_headline(e, t), f"【新規追加】{len(events)}件")
+    """件数が SUMMARY_THRESHOLD を超えたらまとめ投稿1件にする。"""
+    if len(events) > SUMMARY_THRESHOLD:
+        heading = f"【新規追加】{len(events)}件"
+        return [(f"まとめ（{len(events)}件）", build_summary_post(heading, events))]
+    return build_single_posts(events, lambda e, t: new_headline(e, t))
 
 
 class BufferError(Exception):
