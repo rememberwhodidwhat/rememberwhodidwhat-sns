@@ -1557,6 +1557,18 @@
     ]
   },
   {
+    "date": "2013-11-25",
+    "slug": "ishiba-shigeru-okinawa-mps-henoko",
+    "title": "石破茂が自民党幹事長として県外移設を公約していた沖縄県選出の自民国会議員に辺野古移設を容認させた",
+    "people": [
+      "石破茂",
+      "国場幸之助",
+      "比嘉奈津美",
+      "宮崎政久"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2013-12-01",
     "slug": "shinhara-dental-clinic-overbilling",
     "title": "新原秀人（維新）が経営に関与する歯科医院で診療報酬の過大請求が発覚した",
@@ -1942,6 +1954,16 @@
     "people": [
       "菅義偉",
       "古賀茂明"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2015-04-03",
+    "slug": "suga-yoshihide-henoko-shukushuku",
+    "title": "菅義偉が辺野古新基地建設について県民の反対を顧みず「粛々と進める」と繰り返した",
+    "people": [
+      "菅義偉",
+      "翁長雄志"
     ],
     "organizations": []
   },
@@ -2456,6 +2478,27 @@
     ]
   },
   {
+    "date": "2017-01-02",
+    "slug": "dhc-television-news-joshi-takae",
+    "title": "DHCテレビジョンが「ニュース女子」で沖縄の高江ヘリパッド反対運動をテロリストに例え辛淑玉を「黒幕」とするデマを放送した",
+    "people": [
+      "辛淑玉"
+    ],
+    "organizations": [
+      "DHCテレビジョン",
+      "東京メトロポリタンテレビジョン"
+    ]
+  },
+  {
+    "date": "2017-01-17",
+    "slug": "motoya-toshio-apa-hotel-nanjing",
+    "title": "元谷外志雄（アパグループ代表）が南京大虐殺を「でっちあげ」とする自著をアパホテルの客室に置き撤去を拒否した",
+    "people": [
+      "元谷外志雄"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2017-02-06",
     "slug": "ishin-hasegawa-shugiin-2017-yoritsu",
     "title": "維新の会が透析患者差別ブログで炎上した長谷川豊を2017年衆院選の千葉1区候補者として擁立した",
@@ -2759,6 +2802,16 @@
     "organizations": [
       "政治資金オンブズマン"
     ]
+  },
+  {
+    "date": "2018-02-02",
+    "slug": "abe-shinzo-hondo-no-rikai",
+    "title": "安倍晋三が沖縄の基地の県内移設が続いた理由を「移設先となる本土の理解が得られない」と答弁した",
+    "people": [
+      "安倍晋三",
+      "阿部知子"
+    ],
+    "organizations": []
   },
   {
     "date": "2018-02-23",
@@ -3170,6 +3223,24 @@
     "title": "関芳弘（自民）が2019年の中華料理店でのパーティーにも厚労省労働基準局の課長を講師として招いていた",
     "people": [
       "関芳弘"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2019-02-26",
+    "slug": "iwaya-takeshi-okinawa-no-minshushugi",
+    "title": "岩屋毅（自民）が防衛相として辺野古反対の県民投票の結果について「沖縄には沖縄の民主主義があり、国には国の民主主義がある」と述べた",
+    "people": [
+      "岩屋毅"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2019-02-27",
+    "slug": "iwaya-takeshi-ichibu-no-hantai",
+    "title": "岩屋毅（自民）が防衛相として辺野古反対が7割を超えた県民投票の結果を「一部に反対のご意見がある」と表現した",
+    "people": [
+      "岩屋毅"
     ],
     "organizations": []
   },

@@ -16,6 +16,10 @@ today モードでは、date が YYYY-MM（日が不明）の事件はその月�
 events.json は RememberWhoDidWhat リポジトリの
 `uv run build/rememberwhodidwhat-sns.py <このリポジトリのディレクトリ>` で直接書き出し、手動で commit・push する。
 
+各投稿には事件ページのリンクカード（OGP のタイトル・説明・画像）を添付する。
+Bluesky は投稿内の URL から自動でカードを作らないため、投稿側でページを取得して embed を組み立てる。
+ページが取得できない場合は事件タイトルでカードを作り、画像が取得できない場合はサムネイルなしで投稿する。
+
 環境変数:
     BLUESKY_HANDLE        投稿アカウントのハンドル（例: example.bsky.social）
     BLUESKY_APP_PASSWORD  Bluesky の App Password（本パスワードは使わない）
@@ -24,12 +28,16 @@ events.json は RememberWhoDidWhat リポジトリの
 import argparse
 import os
 import sys
+import urllib.request
 from datetime import datetime
+from html.parser import HTMLParser
+from urllib.parse import urljoin
 
-from atproto import Client, client_utils
+from atproto import Client, client_utils, models
 
 from common import (
     JST,
+    SITE_URL,
     event_hashtags,
     event_url,
     fit_hashtags,
@@ -41,6 +49,78 @@ from common import (
 
 # Bluesky の投稿文字数上限（grapheme 単位）。日本語・ASCII のみなら len() で近似できる
 MAX_POST_LENGTH = 300
+
+# リンクカードのサムネイル。事件ページの og:image が取れないとき（ページが未公開等）はサイト共通の画像を使う
+DEFAULT_THUMB_URL = f"{SITE_URL}/og-image.png"
+# Bluesky の blob 上限（サムネイルは 1MB まで）
+MAX_THUMB_BYTES = 1_000_000
+FETCH_TIMEOUT_SECONDS = 15
+USER_AGENT = "rememberwhodidwhat-sns"
+
+
+class OgpParser(HTMLParser):
+    """<meta property="og:*"> / <meta name="description"> を集める。"""
+
+    def __init__(self) -> None:
+        super().__init__()
+        self.meta: dict[str, str] = {}
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if tag != "meta":
+            return
+        a = dict(attrs)
+        key = a.get("property") or a.get("name")
+        if key and a.get("content") is not None:
+            self.meta.setdefault(key, a["content"])
+
+
+def fetch(url: str) -> bytes:
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=FETCH_TIMEOUT_SECONDS) as res:
+        return res.read()
+
+
+def fetch_ogp(url: str) -> dict[str, str]:
+    """ページの OGP を返す。取得できなければ空の dict。"""
+    try:
+        parser = OgpParser()
+        parser.feed(fetch(url).decode("utf-8", errors="replace"))
+        return parser.meta
+    except Exception as e:  # noqa: BLE001 — カードが作れなくても投稿自体は続ける
+        print(f"OGP を取得できませんでした: {url}: {e}", file=sys.stderr)
+        return {}
+
+
+def upload_thumb(client: Client, urls: list[str]):
+    """候補の画像 URL を順に試し、最初に取得できたものを blob としてアップロードする。"""
+    for url in urls:
+        try:
+            data = fetch(url)
+        except Exception as e:  # noqa: BLE001
+            print(f"サムネイルを取得できませんでした: {url}: {e}", file=sys.stderr)
+            continue
+        if len(data) > MAX_THUMB_BYTES:
+            print(f"サムネイルが大きすぎます（{len(data)} bytes）: {url}", file=sys.stderr)
+            continue
+        return client.upload_blob(data).blob
+    return None
+
+
+def build_link_card(client: Client, event: dict) -> models.AppBskyEmbedExternal.Main:
+    """事件ページのリンクカード（タイトル・説明・サムネイル）を作る。"""
+    url = event_url(event)
+    ogp = fetch_ogp(url)
+    thumb_urls = [urljoin(url, ogp["og:image"])] if ogp.get("og:image") else []
+    if DEFAULT_THUMB_URL not in thumb_urls:
+        thumb_urls.append(DEFAULT_THUMB_URL)
+    return models.AppBskyEmbedExternal.Main(
+        external=models.AppBskyEmbedExternal.External(
+            uri=url,
+            title=ogp.get("og:title") or event["title"],
+            description=ogp.get("og:description") or ogp.get("description") or "",
+            thumb=upload_thumb(client, thumb_urls),
+        )
+    )
 
 
 def add_hashtags(tb: client_utils.TextBuilder, event: dict, length: int) -> None:
@@ -92,20 +172,20 @@ def main() -> None:
         if not events:
             print(f"{today.month}月{today.day}日に該当する事件はありません")
             return
-        posts = [(e["slug"], build_today_post(e, today)) for e in events]
+        posts = [(e, build_today_post(e, today)) for e in events]
     else:
         events = load_new_events(args.base_ref)
         if not events:
             print("新規追加された事件はありません")
             return
-        posts = [(e["slug"], build_new_post(e)) for e in events]
+        posts = [(e, build_new_post(e)) for e in events]
 
     client = Client()
     client.login(handle, app_password)
 
-    for slug, post in posts:
-        client.send_post(post)
-        print(f"投稿しました: {slug}")
+    for event, post in posts:
+        client.send_post(post, embed=build_link_card(client, event))
+        print(f"投稿しました: {event['slug']}")
 
 
 if __name__ == "__main__":
