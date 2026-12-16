@@ -1365,7 +1365,7 @@
     "organizations": []
   },
   {
-    "date": "2013-03-30",
+    "date": "2013-03-28",
     "slug": "ido-masatoshi-petition-trash",
     "title": "井戸正利（維新・大阪市議）が大阪市民の陳情書をゴミ箱に捨てた写真をブログに掲載した",
     "people": [
@@ -2137,6 +2137,15 @@
     "organizations": []
   },
   {
+    "date": "2015-10-30",
+    "slug": "subaru-osprey-maintenance-contract",
+    "title": "SUBARU（当時は富士重工業）が米海兵隊オスプレイの定期機体整備を受注した",
+    "people": [],
+    "organizations": [
+      "SUBARU"
+    ]
+  },
+  {
     "date": "2015-11-27",
     "slug": "matsui-ichiro-taishokukin-haishi-gekyu-appu",
     "title": "松井一郎が退職金廃止を掲げながら実際は月給に上乗せし収入を増やしていた",
@@ -2433,9 +2442,9 @@
   {
     "date": "2016-11-10",
     "slug": "zuckerberg-fake-news-crazy-idea",
-    "title": "ザッカーバーグがフェイクニュースの選挙への影響を「ふざけている」と否定した",
+    "title": "マーク・ザッカーバーグがフェイクニュースの選挙への影響を「ふざけている」と否定した",
     "people": [
-      "ザッカーバーグ"
+      "マーク・ザッカーバーグ"
     ],
     "organizations": []
   },
@@ -2858,9 +2867,9 @@
   {
     "date": "2018-04-10",
     "slug": "zuckerberg-cambridge-analytica-testimony",
-    "title": "ザッカーバーグがケンブリッジ・アナリティカの個人情報不正取得問題で米議会に証言し謝罪した",
+    "title": "マーク・ザッカーバーグがケンブリッジ・アナリティカの個人情報不正取得問題で米議会に証言し謝罪した",
     "people": [
-      "ザッカーバーグ"
+      "マーク・ザッカーバーグ"
     ],
     "organizations": []
   },
@@ -3183,9 +3192,9 @@
   {
     "date": "2019-01-29",
     "slug": "zuckerberg-facebook-research-app",
-    "title": "ザッカーバーグ率いるFacebookが未成年含むユーザーに金銭を払いスパイアプリで個人情報を収集した",
+    "title": "マーク・ザッカーバーグ率いるFacebookが未成年含むユーザーに金銭を払いスパイアプリで個人情報を収集した",
     "people": [
-      "ザッカーバーグ"
+      "マーク・ザッカーバーグ"
     ],
     "organizations": []
   },
@@ -5087,9 +5096,9 @@
   {
     "date": "2021-10-07",
     "slug": "zuckerberg-haugen-whistleblower-denial",
-    "title": "ザッカーバーグが内部告発者フランシス・ハウゲンの主張に具体的反証なく反論した",
+    "title": "マーク・ザッカーバーグが内部告発者フランシス・ハウゲンの主張に具体的反証なく反論した",
     "people": [
-      "ザッカーバーグ"
+      "マーク・ザッカーバーグ"
     ],
     "organizations": []
   },
@@ -5536,6 +5545,15 @@
     "people": [],
     "organizations": [
       "立憲民主党"
+    ]
+  },
+  {
+    "date": "2022-05-08",
+    "slug": "sanseito-ishikikaikaku-summit-2022-tickets",
+    "title": "参政党が政治資金パーティー「イシキカイカクサミット2022」で一般席2万円とS席5万円・SS席10万円のチケットを売った",
+    "people": [],
+    "organizations": [
+      "参政党"
     ]
   },
   {
@@ -6136,7 +6154,7 @@
   {
     "date": "2022-11",
     "slug": "musk-x-csam-team-cuts",
-    "title": "イーロン・マスクが児童性的虐待対策を最優先と述べた直後に担当チームを半減させた",
+    "title": "イーロン・マスクが児童性的虐待対策を最優先と述べた直後にTwitterの担当チームを半減させた",
     "people": [
       "イーロン・マスク"
     ],
@@ -6191,7 +6209,7 @@
   {
     "date": "2022-11-10",
     "slug": "musk-x-twitter-blue-eli-lilly-impersonation",
-    "title": "イーロン・マスクが有料認証バッジ導入でなりすましを招きEli Lilly株価が下落した",
+    "title": "イーロン・マスクがTwitterの有料認証バッジ導入でなりすましを招きEli Lilly株価が下落した",
     "people": [
       "イーロン・マスク"
     ],
@@ -6209,7 +6227,7 @@
   {
     "date": "2022-11-19",
     "slug": "musk-reinstates-trump-twitter-account-2022",
-    "title": "イーロン・マスクがユーザー投票で議事堂襲撃事件により永久凍結されていたトランプのアカウントを復活させた",
+    "title": "イーロン・マスクがユーザー投票で議事堂襲撃事件により永久凍結されていたトランプのTwitterアカウントを復活させた",
     "people": [
       "イーロン・マスク",
       "ドナルド・トランプ"
@@ -6219,7 +6237,7 @@
   {
     "date": "2022-11-19",
     "slug": "musk-x-reinstates-banned-extremist-accounts",
-    "title": "イーロン・マスクが永久凍結されていた極右・陰謀論アカウントを大量に復活させた",
+    "title": "イーロン・マスクが永久凍結されていた極右・陰謀論のTwitterアカウントを大量に復活させた",
     "people": [
       "イーロン・マスク"
     ],
@@ -6310,7 +6328,7 @@
   {
     "date": "2022-12-14",
     "slug": "musk-elonjet-account-suspended-new-policy",
-    "title": "イーロン・マスクが規約を急遽新設し自家用機追跡アカウント「ElonJet」を凍結した",
+    "title": "イーロン・マスクがTwitterの規約を急遽新設し自家用機追跡アカウント「ElonJet」を凍結した",
     "people": [
       "イーロン・マスク"
     ],
@@ -6319,7 +6337,7 @@
   {
     "date": "2022-12-15",
     "slug": "musk-mass-suspends-journalists-thursday-night-massacre",
-    "title": "イーロン・マスクがElonJetを報じた記者らのアカウントを一斉凍結した（Thursday Night Massacre）",
+    "title": "イーロン・マスクがElonJetを報じた記者らのTwitterアカウントを一斉凍結した（Thursday Night Massacre）",
     "people": [
       "イーロン・マスク"
     ],
@@ -6450,7 +6468,7 @@
   {
     "date": "2023-02-14",
     "slug": "musk-x-algorithm-self-boost-whistleblower",
-    "title": "イーロン・マスクが自身の投稿をアルゴリズムで優先表示させていたと内部告発された",
+    "title": "イーロン・マスクがTwitterで自身の投稿をアルゴリズムで優先表示させていたと内部告発された",
     "people": [
       "イーロン・マスク"
     ],
@@ -6669,7 +6687,7 @@
   {
     "date": "2023-04-12",
     "slug": "twitter-npr-pbs-state-affiliated-media-label-reversed",
-    "title": "イーロン・マスクがNPR等公共放送に「政府系メディア」ラベルを付与し反発を受けて撤回した",
+    "title": "イーロン・マスクがTwitterでNPR等公共放送に「政府系メディア」ラベルを付与し反発を受けて撤回した",
     "people": [
       "イーロン・マスク"
     ],
@@ -6902,10 +6920,10 @@
   {
     "date": "2023-06-21",
     "slug": "musk-zuckerberg-cage-match",
-    "title": "イーロン・マスクとザッカーバーグが格闘試合での対決を宣言した",
+    "title": "イーロン・マスクとマーク・ザッカーバーグが格闘試合での対決を宣言した",
     "people": [
       "イーロン・マスク",
-      "ザッカーバーグ"
+      "マーク・ザッカーバーグ"
     ],
     "organizations": []
   },
@@ -6959,7 +6977,7 @@
   {
     "date": "2023-07-01",
     "slug": "twitter-x-read-limit-outage-2023",
-    "title": "イーロン・マスクが閲覧数上限を突如導入し大規模障害と混乱を招いた",
+    "title": "イーロン・マスクがTwitterに閲覧数上限を突如導入し大規模障害と混乱を招いた",
     "people": [
       "イーロン・マスク"
     ],
@@ -7814,7 +7832,7 @@
   {
     "date": "2023-11-29",
     "slug": "musk-dealbook-go-fuck-yourself-advertisers",
-    "title": "イーロン・マスクがDealBook Summitで広告出稿を停止した企業に「くたばれ」と暴言を吐いた",
+    "title": "イーロン・マスクがDealBook SummitでXへの広告出稿を停止した企業に「くたばれ」と暴言を吐いた",
     "people": [
       "イーロン・マスク"
     ],
@@ -8945,9 +8963,9 @@
   {
     "date": "2024-01-31",
     "slug": "zuckerberg-senate-hearing-blood-on-hands-apology",
-    "title": "ザッカーバーグが上院公聴会で「血で手が汚れている」と非難され児童被害者家族に謝罪した",
+    "title": "マーク・ザッカーバーグが上院公聴会で「血で手が汚れている」と非難され児童被害者家族に謝罪した",
     "people": [
-      "ザッカーバーグ"
+      "マーク・ザッカーバーグ"
     ],
     "organizations": []
   },
@@ -9299,7 +9317,7 @@
   {
     "date": "2024-03-28",
     "slug": "musk-admits-ermnmusk-burner-account-in-deposition",
-    "title": "イーロン・マスクが幼い息子になりすました別アカウント@ErmnMuskを自ら運用していたと宣誓証言で認めた",
+    "title": "イーロン・マスクが幼い息子になりすましたXの別アカウント@ErmnMuskを自ら運用していたと宣誓証言で認めた",
     "people": [
       "イーロン・マスク"
     ],
@@ -10571,9 +10589,9 @@
   {
     "date": "2025-01-07",
     "slug": "zuckerberg-fact-check-abolition-trump-alignment",
-    "title": "ザッカーバーグがファクトチェック廃止を発表しトランプに接近した",
+    "title": "マーク・ザッカーバーグがMetaのファクトチェック廃止を発表しトランプに接近した",
     "people": [
-      "ザッカーバーグ",
+      "マーク・ザッカーバーグ",
       "ドナルド・トランプ"
     ],
     "organizations": []
@@ -10581,9 +10599,9 @@
   {
     "date": "2025-01-10",
     "slug": "zuckerberg-masculine-energy-comment",
-    "title": "ザッカーバーグが「男性的エネルギーは良いもの」と発言し企業文化の多様性推進を批判した",
+    "title": "マーク・ザッカーバーグが「男性的エネルギーは良いもの」と発言し企業文化の多様性推進を批判した",
     "people": [
-      "ザッカーバーグ"
+      "マーク・ザッカーバーグ"
     ],
     "organizations": []
   },
@@ -11025,6 +11043,15 @@
     ]
   },
   {
+    "date": "2025-05",
+    "slug": "sanseito-tohokai-continuous-donation",
+    "title": "参政党が月額10万円の継続寄付「橙鳳会」で中身を明かさない特製記念品と別料金のボードとの忘年会への参加権を特典にした",
+    "people": [],
+    "organizations": [
+      "参政党"
+    ]
+  },
+  {
     "date": "2025-05-01",
     "slug": "yoneyama-ryuichi-nichidai-hojokin-teishi-datou-toukou",
     "title": "米山隆一（立憲）がReHacQで討論した西田亮介教授の所属する日本大学について「補助金の停止は極めて妥当」と投稿し後に削除した",
@@ -11102,6 +11129,24 @@
     "organizations": []
   },
   {
+    "date": "2025-05-17",
+    "slug": "sanseito-2025-crowdfunding-lecture-hosting-rights",
+    "title": "神谷宗幣が2025年参院選前に参政党のクラウドファンディングで100万円の寄付の見返りに会場費を寄付者負担とする自身の講演会の主催権を付けた",
+    "people": [
+      "神谷宗幣"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2025-05-17",
+    "slug": "sanseito-fes-2025-hiyaku-ss-seat-200000-yen",
+    "title": "参政党が政治資金パーティー「参政党FES 2025飛躍」で記念撮影会と神谷宗幣との握手・サイン会付きのSS席を20万円で売った",
+    "people": [],
+    "organizations": [
+      "参政党"
+    ]
+  },
+  {
     "date": "2025-05-18",
     "slug": "eto-taku-never-bought-rice",
     "title": "江藤拓（自民）が農水相在任中にコメ価格高騰のなか講演で「コメは買ったことがない」「売るほどある」と発言した",
@@ -11137,6 +11182,15 @@
     ],
     "organizations": [
       "神奈川県警"
+    ]
+  },
+  {
+    "date": "2025-05-25",
+    "slug": "sanseito-fukuoka-fes-2025-golden-pine-ticket",
+    "title": "参政党福岡県支部連合会が政治資金パーティー「参政党FES 2025 in福岡」で最前列の黄金松チケットを梅チケットの10倍の5万円で売った",
+    "people": [],
+    "organizations": [
+      "参政党"
     ]
   },
   {
@@ -11185,6 +11239,15 @@
       "森かれん"
     ],
     "organizations": []
+  },
+  {
+    "date": "2025-06-08",
+    "slug": "sanseito-kumamoto-fes-2025-ss-seat",
+    "title": "参政党熊本県支部連合会が政治資金パーティー「火の国奪還！」で中身を示さない特典2点付きの最前列のSS席を一般席の4倍の2万円で売った",
+    "people": [],
+    "organizations": [
+      "参政党"
+    ]
   },
   {
     "date": "2025-06-14",
@@ -11510,6 +11573,26 @@
     "organizations": []
   },
   {
+    "date": "2025-07-17",
+    "slug": "sanseito-ishikikaikaku-9-million-unreported",
+    "title": "参政党が神谷宗幣の親族が代表を務めるイシキカイカクとの900万円のやり取りを政治資金収支報告書に記載しなかった",
+    "people": [
+      "神谷宗幣"
+    ],
+    "organizations": [
+      "参政党"
+    ]
+  },
+  {
+    "date": "2025-07-17",
+    "slug": "sanseito-yamagata-branch-grant-unreported",
+    "title": "参政党が山形支部への支部交付金320万6000円を支部の政治資金収支報告書に記載していなかった",
+    "people": [],
+    "organizations": [
+      "参政党"
+    ]
+  },
+  {
     "date": "2025-07-18",
     "slug": "sasaki-rie-sdd-autosports-secretary-daughter",
     "title": "佐々木理江（維新）が投資疑惑のある関連会社役員歴と秘書の娘の会社へのビラ発注問題を抱えたまま参院初当選した",
@@ -11641,9 +11724,9 @@
   {
     "date": "2025-08-14",
     "slug": "zuckerberg-meta-ai-chatbot-minors-sensual-content",
-    "title": "ザッカーバーグ率いるMetaがAIチャットボットに未成年との官能的会話を許容する内部規定を設けていた",
+    "title": "マーク・ザッカーバーグ率いるMetaがAIチャットボットに未成年との官能的会話を許容する内部規定を設けていた",
     "people": [
-      "ザッカーバーグ"
+      "マーク・ザッカーバーグ"
     ],
     "organizations": []
   },
@@ -12669,6 +12752,15 @@
   },
   {
     "date": "2026-01",
+    "slug": "sanseito-2026-crowdfunding-lecture-hosting-rights",
+    "title": "神谷宗幣が2026年衆院選前に参政党のクラウドファンディングで100万円・200万円の寄付の見返りに会場費を寄付者負担とするボードや自身の講演会の主催権を付けた",
+    "people": [
+      "神谷宗幣"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2026-01",
     "slug": "suginami-jimin-health-insurance-card-retention-opposition",
     "title": "杉並区議会自民党が健康保険証の存続を求める陳情に反対した",
     "people": [
@@ -13359,6 +13451,15 @@
       "安達悠司"
     ],
     "organizations": []
+  },
+  {
+    "date": "2026-03-07",
+    "slug": "sanseito-fest-2026-ss-seat-200000-yen",
+    "title": "参政党が政治資金パーティー「参政党FEST 2026 協奏」で神谷宗幣との握手・サイン会付きのSS席を20万円で売った",
+    "people": [],
+    "organizations": [
+      "参政党"
+    ]
   },
   {
     "date": "2026-03-08",
@@ -14113,7 +14214,7 @@
   {
     "date": "2026-06-04",
     "slug": "takaichi-audio-data-confirmation-excuse",
-    "title": "高市早苗が中傷動画音声データの確認を有料会員でないことを理由に怠った",
+    "title": "高市早苗が中傷動画音声データの確認を文春の有料会員でないことを理由に怠った",
     "people": [
       "高市早苗"
     ],
@@ -14965,7 +15066,7 @@
     "slug": "meta-ai-layoff-targeting-leave-takers-lawsuit",
     "title": "Metaが病気・育児休暇取得者をAIで狙い撃ちして解雇したとして元従業員26人に提訴された",
     "people": [
-      "ザッカーバーグ"
+      "マーク・ザッカーバーグ"
     ],
     "organizations": []
   },
@@ -16805,6 +16906,15 @@
       "辻元清美"
     ],
     "organizations": []
+  },
+  {
+    "date": "2026-11-25",
+    "slug": "sanseito-fest-2027-ss-seat-200000-yen",
+    "title": "参政党が政治資金パーティー「参政党FEST 2027 テイクルート」でボードメンバーとのお茶会付きのSS席を20万円で売り出した",
+    "people": [],
+    "organizations": [
+      "参政党"
+    ]
   },
   {
     "date": "2026-11-29",
