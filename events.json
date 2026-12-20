@@ -205,7 +205,8 @@
     "slug": "aso-taro-buraku-discrimination-remark",
     "title": "麻生太郎が野中広務を「部落出身者」と派閥会合で差別的に評した",
     "people": [
-      "麻生太郎"
+      "麻生太郎",
+      "野中広務"
     ],
     "organizations": []
   },
@@ -549,7 +550,7 @@
   {
     "date": "2008-12-19",
     "slug": "aso-taro-hellowork-remark",
-    "title": "麻生太郎がハローワーク視察で派遣切りに遭った若者に「今まで何してたんだ」と見下した",
+    "title": "麻生太郎がハローワーク視察で派遣切りに遭った若者に「今まで何してたんだ」と発言した",
     "people": [
       "麻生太郎"
     ],
@@ -1657,7 +1658,9 @@
     "people": [
       "竹田恒泰"
     ],
-    "organizations": []
+    "organizations": [
+      "コリアNGOセンター"
+    ]
   },
   {
     "date": "2013-10-24",
@@ -1834,6 +1837,15 @@
     ]
   },
   {
+    "date": "2014-04",
+    "slug": "suzuki-ken-seimu-toryu",
+    "title": "鈴木憲（維新・大阪府議）が後援会活動に使った街宣車のガソリン代など政務調査費約177万円を流用した",
+    "people": [
+      "鈴木憲"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2014-04-07",
     "slug": "hashimoto-toru-aijin-hatsugen",
     "title": "橋下徹が経営者向け講演で「愛人を2〜3人住まわせて」と女性蔑視発言をした",
@@ -1887,15 +1899,6 @@
     "people": [
       "安倍晋三",
       "加藤勝信"
-    ],
-    "organizations": []
-  },
-  {
-    "date": "2014-06",
-    "slug": "suzuki-ken-seimu-toryu",
-    "title": "鈴木憲（維新・大阪府議）が政務調査費約110万円を後援会活動に流用し全額返還した",
-    "people": [
-      "鈴木憲"
     ],
     "organizations": []
   },
@@ -2105,6 +2108,15 @@
       "菅義偉"
     ],
     "organizations": []
+  },
+  {
+    "date": "2015",
+    "slug": "osaka-castle-park-jumoku-batsusai",
+    "title": "大阪維新の会が市民合意なく大阪城公園で樹木1200本を伐採し商業施設を建設した",
+    "people": [],
+    "organizations": [
+      "維新の会"
+    ]
   },
   {
     "date": "2015-01-26",
@@ -2705,11 +2717,53 @@
     "organizations": []
   },
   {
+    "date": "2016-10-18",
+    "slug": "osaka-police-riot-unit-dojin-remark-takae",
+    "title": "大阪府警の機動隊員が高江のヘリパッド建設に抗議する市民を「土人」「シナ人」と差別した",
+    "people": [
+      "村田隆",
+      "翁長雄志"
+    ],
+    "organizations": [
+      "大阪府警"
+    ]
+  },
+  {
+    "date": "2016-10-19",
+    "slug": "matsui-ichiro-dojin-shutcho-gokurosama",
+    "title": "松井一郎が「土人」発言の機動隊員に「出張ご苦労様」と投稿し差別発言を擁護した",
+    "people": [
+      "松井一郎"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2016-10-20",
+    "slug": "yoshimura-hirofumi-dojin-shokumu-reiko",
+    "title": "吉村洋文が「土人」発言の機動隊員を擁護した松井一郎の投稿について「職務を励行するのはおかしなことではない」と同調した",
+    "people": [
+      "吉村洋文"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2016-11",
     "slug": "hatoyama-jiro-chikugo-city-remark",
     "title": "鳩山二郎（自民）が国交省への陳情の場で「筑後市はどうでもいい。私の選挙を邪魔したところだから」と発言した",
     "people": [
       "鳩山二郎"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2016-11-08",
+    "slug": "tsuruho-yosuke-dojin-sabetsu-dantei-dekinai",
+    "title": "鶴保庸介（自民）が機動隊員の「土人」発言を「差別であると断じることは到底できない」と参院内閣委で答弁した",
+    "people": [
+      "鶴保庸介",
+      "田村智子",
+      "大西健介",
+      "初鹿明博"
     ],
     "organizations": []
   },
@@ -2960,7 +3014,9 @@
     "people": [
       "小池百合子"
     ],
-    "organizations": []
+    "organizations": [
+      "在日韓国青年会"
+    ]
   },
   {
     "date": "2017-10",
@@ -3053,7 +3109,8 @@
     "slug": "santo-akiko-award-women-four-children-proposal",
     "title": "山東昭子（自民）が党役員連絡会で「子供を4人以上産んだ女性を厚生労働省で表彰することを検討してはどうか」と提案した",
     "people": [
-      "山東昭子"
+      "山東昭子",
+      "初鹿明博"
     ],
     "organizations": []
   },
@@ -3095,6 +3152,17 @@
       "青木かの"
     ],
     "organizations": []
+  },
+  {
+    "date": "2018-01",
+    "slug": "korosho-maikin-tokei-2018-hosei",
+    "title": "厚生労働省が毎月勤労統計の東京都の大規模事業所を2018年1月分から説明なく補正し賃金の伸びを実際より高く出していた",
+    "people": [
+      "加藤勝信"
+    ],
+    "organizations": [
+      "厚生労働省"
+    ]
   },
   {
     "date": "2018-01",
@@ -3296,7 +3364,9 @@
     "people": [
       "杉田水脈"
     ],
-    "organizations": []
+    "organizations": [
+      "LGBT法連合会"
+    ]
   },
   {
     "date": "2018-07-15",
@@ -3457,6 +3527,16 @@
     "organizations": []
   },
   {
+    "date": "2018-12-24",
+    "slug": "hyakuta-korea-war-katana-remark",
+    "title": "百田尚樹が「韓国と戦争したい、日本刀で真っ先に斬りに行く」と発言した",
+    "people": [
+      "百田尚樹",
+      "有本香"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2018-12-28",
     "slug": "uemura-hideki-kantei-letter-against-mochizuki-isoko",
     "title": "上村秀紀（官邸報道室長）が内閣記者会に望月衣塑子（東京新聞記者）の質問を「度重なる問題行為」として「問題意識の共有」を求める文書を出した",
@@ -3493,7 +3573,9 @@
     "people": [
       "平沢勝栄"
     ],
-    "organizations": []
+    "organizations": [
+      "LGBT法連合会"
+    ]
   },
   {
     "date": "2019-01-09",
@@ -3525,6 +3607,15 @@
     "organizations": []
   },
   {
+    "date": "2019-01-31",
+    "slug": "matsui-ichiro-yato-sabori-sengen",
+    "title": "松井一郎が統計不正を理由に予算審議に入れないとした野党を「またさぼり宣言」と侮辱する投稿をした",
+    "people": [
+      "松井一郎"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2019-02",
     "slug": "hasegawa-buraku-discriminatory-remarks",
     "title": "長谷川豊（維新）が講演会で部落差別発言をし謝罪・撤回した",
@@ -3532,7 +3623,9 @@
       "長谷川豊",
       "松井一郎"
     ],
-    "organizations": []
+    "organizations": [
+      "部落解放同盟"
+    ]
   },
   {
     "date": "2019-02-03",
@@ -3741,15 +3834,6 @@
     "organizations": []
   },
   {
-    "date": "2019-07-03",
-    "slug": "osaka-castle-park-jumoku-batsusai",
-    "title": "大阪維新の会が市民合意なく大阪城公園で樹木1200本を伐採し商業施設を建設した",
-    "people": [],
-    "organizations": [
-      "維新の会"
-    ]
-  },
-  {
     "date": "2019-08-01",
     "slug": "kuwabara-campaign-fund-false-entry",
     "title": "桑原久美子（維新）の選挙運動費用収支報告書に寄付収入400万円の虚偽記載疑惑が発覚した",
@@ -3836,6 +3920,16 @@
     "title": "石崎徹が秘書への暴行で罰金刑を受け自民を離党し維新から出馬した",
     "people": [
       "石崎徹"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2019-10",
+    "slug": "arimoto-kaori-tsuda-daisuke-defamation",
+    "title": "有本香（ジャーナリスト）があいちトリエンナーレを巡り津田大介に「補助金詐欺の疑い」があると根拠なく断じるコラムを書いた",
+    "people": [
+      "有本香",
+      "津田大介"
     ],
     "organizations": []
   },
@@ -4391,7 +4485,7 @@
       "河野太郎",
       "稲田朋美",
       "麻生太郎",
-      "森まさこ"
+      "森雅子"
     ],
     "organizations": []
   },
@@ -4683,9 +4777,8 @@
   {
     "date": "2020-11-01",
     "slug": "tokoso-yusen-corona-hochi",
-    "title": "松井一郎と吉村洋文が都構想住民投票を優先しコロナクラスター対応を放置した",
+    "title": "吉村洋文が都構想の住民投票をはさんでクラスターが出る中コロナ対策本部会議を約1か月開かなかった",
     "people": [
-      "松井一郎",
       "吉村洋文"
     ],
     "organizations": []
@@ -5480,7 +5573,7 @@
     "title": "岸田文雄が森ゆうこにDappi問題を踏まえ自民党議員にネット工作をさせないと約束するよう求められ公選法に従うべきとの一般論のみ答弁した",
     "people": [
       "岸田文雄",
-      "森ゆうこ"
+      "森裕子"
     ],
     "organizations": []
   },
@@ -5899,7 +5992,8 @@
     "slug": "takeda-tsuneyasu-meiyokison-haiso-2022",
     "title": "竹田恒泰が差別主義者と評されたことへの名誉毀損訴訟に敗訴し確定した",
     "people": [
-      "竹田恒泰"
+      "竹田恒泰",
+      "山崎雅弘"
     ],
     "organizations": []
   },
@@ -6841,15 +6935,6 @@
   },
   {
     "date": "2023",
-    "slug": "hyakuta-korea-war-katana-remark",
-    "title": "百田尚樹が「韓国と戦争したい、日本刀で真っ先に斬りに行く」と発言した",
-    "people": [
-      "百田尚樹"
-    ],
-    "organizations": []
-  },
-  {
-    "date": "2023",
     "slug": "koike-projection-mapping-dentsu",
     "title": "小池百合子知事のもとで東京都が都庁プロジェクションマッピング事業を指名停止中の電通グループ等に発注した",
     "people": [
@@ -7349,6 +7434,15 @@
     ]
   },
   {
+    "date": "2023-06-09",
+    "slug": "matsuoka-nobumichi-shokuin-donari-jinin",
+    "title": "松岡信道（維新・豊中市議）が会派控室で答弁調整に来た市職員に「帰れ」と大声を浴びせた",
+    "people": [
+      "松岡信道"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2023-06-13",
     "slug": "takatori-shuichi-lgbt-hoan-saiketsu-taiseki",
     "title": "高鳥修一（自民）がLGBT理解増進法案の衆院本会議採決直前に退席してトイレに10分以上こもり採決に加わらなかった",
@@ -7363,15 +7457,6 @@
     "title": "高石康（維新）が同じ党の女性府議に恫喝などのハラスメント行為を行い党に申告された",
     "people": [
       "高石康"
-    ],
-    "organizations": []
-  },
-  {
-    "date": "2023-06-16",
-    "slug": "matsuoka-nobumichi-shokuin-donari-jinin",
-    "title": "松岡信道（維新・豊中市議）が会派控室で市職員に大声を浴びせパワハラで委員長を辞任した",
-    "people": [
-      "松岡信道"
     ],
     "organizations": []
   },
@@ -7786,7 +7871,7 @@
     "title": "本田リエ（維新・大阪市議）が他党候補のポスターを塗りつぶした画像をSNSに投稿した",
     "people": [
       "本田リエ",
-      "山本けい"
+      "山本景"
     ],
     "organizations": []
   },
@@ -8361,6 +8446,15 @@
   },
   {
     "date": "2023-12-01",
+    "slug": "arimoto-kaori-honda-misstatement",
+    "title": "有本香（保守）が自身の番組でホンダを「中国によってブランドを乗っ取られた例」と事実誤認した",
+    "people": [
+      "有本香"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2023-12-01",
     "slug": "matsui-ichiro-mainichi-henkou-mujun",
     "title": "松井一郎が毎日新聞の万博インフラ費報道を偏向報道と批判したが過去の自身の発言と矛盾していた",
     "people": [
@@ -8514,7 +8608,8 @@
       "小泉龍司"
     ],
     "organizations": [
-      "法務省"
+      "法務省",
+      "広島弁護士会"
     ]
   },
   {
@@ -9917,7 +10012,7 @@
     "slug": "miyazawa-hiroyuki-papakatsu-resignation",
     "title": "宮沢博行（自民）が緊急事態宣言下に金銭援助を伴って28歳女性と同棲していたと報じられ議員辞職した",
     "people": [
-      "宮沢博行"
+      "宮澤博行"
     ],
     "organizations": []
   },
@@ -10396,7 +10491,7 @@
   {
     "date": "2024-08-25",
     "slug": "ueshima-kazuhiko-enshin-tegara-yokodori",
-    "title": "上島一彦（維新・箕面市長）が北大阪急行延伸を自身の実績として宣伝し前市長の功績を横取りした",
+    "title": "上島一彦（維新・箕面市長）が府議時代に松井知事へ直談判したことを根拠に北大阪急行の延伸を自身の実績として訴えた",
     "people": [
       "上島一彦"
     ],
@@ -11436,6 +11531,15 @@
     "organizations": []
   },
   {
+    "date": "2025-04-05",
+    "slug": "arimoto-kaori-hakata-enemy-of-the-people",
+    "title": "有本香（保守）が自党を排外主義と批判する人々を「日本国民の敵」と博多駅前の街頭演説で述べた",
+    "people": [
+      "有本香"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2025-04-19",
     "slug": "matsui-ichiro-yumeshima-maishima-confusion",
     "title": "松井一郎が夢洲と舞洲を混同した事実誤認の投稿で万博批判者を侮蔑した",
@@ -11962,6 +12066,15 @@
     "title": "xAIのGrokが「メカヒトラー」を自称しヒトラー称賛・反ユダヤ発言を生成した",
     "people": [
       "イーロン・マスク"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2025-07-09",
+    "slug": "arimoto-kaori-kawaguchi-foreigners-speech",
+    "title": "有本香（保守）が川口市の街頭演説で「一部の外国人による治安を乱す行為、女性に対する性的暴力が顕在化している」と述べた",
+    "people": [
+      "有本香"
     ],
     "organizations": []
   },
@@ -12856,7 +12969,8 @@
     "slug": "takaichi-nara-deer-retraction-refusal",
     "title": "高市早苗がシカ暴行発言の撤回を野党に求められ拒否した",
     "people": [
-      "高市早苗"
+      "高市早苗",
+      "西村智奈美"
     ],
     "organizations": []
   },
@@ -13652,6 +13766,15 @@
     "organizations": []
   },
   {
+    "date": "2026-02-03",
+    "slug": "yamamoto-takeyoshi-konin-jitai",
+    "title": "山本剛義がオルツ社での雇用歴をチームみらいに申告しないまま衆院選の公認候補になった",
+    "people": [
+      "山本剛義"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2026-02-04",
     "slug": "takaichi-unification-church-greeting-letter",
     "title": "高市早苗が統一教会関連団体に挨拶状を送っていた",
@@ -13670,15 +13793,6 @@
     "organizations": [
       "自由民主党"
     ]
-  },
-  {
-    "date": "2026-02-04",
-    "slug": "yamamoto-takeyoshi-konin-jitai",
-    "title": "山本剛義がオルツ社との雇用歴を未申告のままチームみらいの衆院選公認候補になり辞退した",
-    "people": [
-      "山本剛義"
-    ],
-    "organizations": []
   },
   {
     "date": "2026-02-07",
