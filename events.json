@@ -181,6 +181,15 @@
     "organizations": []
   },
   {
+    "date": "2000-09-28",
+    "slug": "takaichi-sanae-kenpo-zenbun-omedetai",
+    "title": "高市早苗が衆院憲法調査会で憲法前文の平和主義の一文を「非常におめでたい一文」と呼び改憲の機会があれば「真っ先に変えよう」と述べた",
+    "people": [
+      "高市早苗"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2001-01-25",
     "slug": "matsuo-katsutoshi-gaimusho-kimitsuhi",
     "title": "松尾克俊（外務省要人外国訪問支援室長）が首相の外国訪問のため官邸から受け取った経費を横領し競走馬の購入などに充てた",
@@ -1281,6 +1290,15 @@
     ]
   },
   {
+    "date": "2012-09",
+    "slug": "ishihara-nobuteru-namapo",
+    "title": "石原伸晃（自民）が自民党総裁選中の報道番組で生活保護を「ナマポ」と呼んだ",
+    "people": [
+      "石原伸晃"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2012-09-01",
     "slug": "tokyo-police-pc-remote-control-false-arrest",
     "title": "警視庁がPC遠隔操作ウイルスによる幼稚園への襲撃予告で福岡の男性をアリバイも調べず誤認逮捕した",
@@ -1377,6 +1395,15 @@
     "organizations": []
   },
   {
+    "date": "2012-12-07",
+    "slug": "katayama-satsuki-tenpu-jinken-ron",
+    "title": "片山さつき（自民）が自民党の憲法改正草案について「天賦人権論をとるのは止めよう、というのが私たちの基本的考え方です」と投稿した",
+    "people": [
+      "片山さつき"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2012-12-16",
     "slug": "tasaka-campaign-staff-election-law-violation",
     "title": "田坂幾太（維新）陣営の運動員が公職選挙法違反で逮捕された",
@@ -1409,6 +1436,19 @@
     "title": "武部新（自民）の後援会幹部が2012年衆院選で運動員に報酬として商品券を渡したとして公職選挙法違反（買収）容疑で逮捕された",
     "people": [
       "武部新"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2013-01-15",
+    "slug": "matsui-ichiro-ishin-vote-buying-reprimand-2013",
+    "title": "松井一郎が衆院選陣営の運動員逮捕に「候補者の責任であり除名だ」と述べた後に上西小百合ら4人を厳重注意にとどめた",
+    "people": [
+      "松井一郎",
+      "上西小百合",
+      "足立康史",
+      "桜内文城",
+      "田坂幾太"
     ],
     "organizations": []
   },
@@ -1486,11 +1526,22 @@
     "organizations": []
   },
   {
-    "date": "2013-04-11",
+    "date": "2013-04-10",
     "slug": "miyamoto-kazutaka-ukai-kenkin",
     "title": "宮本一孝（維新・大阪府議）が自民党時代に党支部への個人資金寄付を後援会に還流させ不正な所得税控除を受けた",
     "people": [
       "宮本一孝"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2013-04-19",
+    "slug": "aso-taro-csis-water-privatization",
+    "title": "麻生太郎が米シンクタンクCSISでの講演後の質疑で日本の水道を「すべて民営化します」と述べた",
+    "people": [
+      "麻生太郎",
+      "福島瑞穂",
+      "安倍晋三"
     ],
     "organizations": []
   },
@@ -1534,11 +1585,30 @@
     "organizations": []
   },
   {
+    "date": "2013-05-17",
+    "slug": "nishimura-shingo-ianfu-uyouyo-hatsugen",
+    "title": "西村眞悟（維新）が「売春婦はまだウヨウヨいる。大阪の繁華街で韓国人に『慰安婦』と言ったらいい」と党の代議士会で民族・女性を蔑視した",
+    "people": [
+      "西村眞悟"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2013-05-20",
     "slug": "hata-tomoko-hpv-vaccine-0007-percent-suspension-demand",
     "title": "はたともこ（生活）が国会でHPVワクチンの必要性を「0.007%」と試算し接種の即刻中止を求めた",
     "people": [
       "はたともこ"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2013-06-28",
+    "slug": "hirai-takuya-damare-babaa",
+    "title": "平井卓也（自民）がネット党首討論のコメント欄に福島瑞穂へ「黙れ、ばばあ！」と書き込んだ",
+    "people": [
+      "平井卓也",
+      "福島瑞穂"
     ],
     "organizations": []
   },
@@ -1614,21 +1684,21 @@
     "organizations": []
   },
   {
-    "date": "2013-09-01",
-    "slug": "yoshida-takashi-sankiku-sekkara",
-    "title": "橋下徹が主導した公募校長制度で採用された吉田敬が保護者にセクハラを行い懲戒処分・更迭・退職となった",
+    "date": "2013-09",
+    "slug": "mori-nobuto-sekkara",
+    "title": "橋下徹が最終面接を実施した公募区長・森伸人が女性職員にセクハラを行い懲戒処分・降格された",
     "people": [
-      "吉田敬",
+      "森伸人",
       "橋下徹"
     ],
     "organizations": []
   },
   {
-    "date": "2013-09-13",
-    "slug": "mori-nobuto-sekkara",
-    "title": "橋下徹が最終面接を実施した公募区長・森伸人が女性職員にセクハラを行い懲戒処分・降格された",
+    "date": "2013-09-01",
+    "slug": "yoshida-takashi-sankiku-sekkara",
+    "title": "橋下徹が主導した公募校長制度で採用された吉田敬が保護者にセクハラを行い懲戒処分・更迭・退職となった",
     "people": [
-      "森伸人",
+      "吉田敬",
       "橋下徹"
     ],
     "organizations": []
@@ -1768,7 +1838,7 @@
     "organizations": []
   },
   {
-    "date": "2014-01-01",
+    "date": "2014-01",
     "slug": "tokura-shogo-gyosha-yuchaku",
     "title": "橋下徹が最終面接を実施した公募区長・都倉尚吾が受注業者と不適切な会食を繰り返し降格された",
     "people": [
@@ -1866,6 +1936,15 @@
   },
   {
     "date": "2014-05",
+    "slug": "katayama-satsuki-fuchu-beer-donation",
+    "title": "片山さつき（自民）が府中市のくらやみ祭りの寄付者看板に「麦酒一箱」の寄付者として名前を掲示されていた",
+    "people": [
+      "片山さつき"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2014-05",
     "slug": "takenaka-heizo-tokku-pasona-orix",
     "title": "竹中平蔵が国家戦略特区諮問会議の民間議員として外国人家事支援事業を提案し、自身が会長のパソナが同事業の事業者に選ばれた",
     "people": [
@@ -1929,6 +2008,15 @@
     "title": "竹田恒泰が長崎の被爆者語り部を反日活動家だと根拠なく批判した",
     "people": [
       "竹田恒泰"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2014-06-16",
+    "slug": "ishihara-nobuteru-saigo-wa-kanemedesho",
+    "title": "石原伸晃（環境相）が福島の中間貯蔵施設の建設を巡り「最後は金目でしょ」と述べた",
+    "people": [
+      "石原伸晃"
     ],
     "organizations": []
   },
@@ -2128,7 +2216,7 @@
     "organizations": []
   },
   {
-    "date": "2015-03-12",
+    "date": "2015-03-11",
     "slug": "nakahara-toru-pawahara",
     "title": "中原徹（維新）が大阪府教育長として教育委員や職員にパワハラ発言を行い第三者委員会に認定され辞職した",
     "people": [
@@ -2447,6 +2535,15 @@
   },
   {
     "date": "2016-01",
+    "slug": "katayama-satsuki-urawa-signboard-unpermitted",
+    "title": "片山さつき（自民）の関係会社がさいたま市の許可を受けずに浦和駅近くに著書の宣伝看板を設置していた",
+    "people": [
+      "片山さつき"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2016-01",
     "slug": "motegi-toshimitsu-incense-distribution",
     "title": "茂木敏充の秘書らが選挙区内で有権者に線香などを配っていた",
     "people": [
@@ -2658,6 +2755,15 @@
       "中谷裕之"
     ],
     "organizations": []
+  },
+  {
+    "date": "2016-07-22",
+    "slug": "cool-japan-fund-party-lottery-sexual-harassment",
+    "title": "クールジャパン機構の専務取締役が懇親会で女性従業員らに「当たり！！ワインディナーwith監査役」などと書いたくじを引かせた",
+    "people": [],
+    "organizations": [
+      "クールジャパン機構"
+    ]
   },
   {
     "date": "2016-08-12",
@@ -2945,7 +3051,7 @@
   {
     "date": "2017-06-26",
     "slug": "miura-underage-prostitution-arrest",
-    "title": "三浦一成（維新・市川市議）が女子中学生を買春したとして逮捕された",
+    "title": "三浦一成（自民・市川市議、以前に維新所属）が女子中学生を買春したとして逮捕された",
     "people": [
       "三浦一成"
     ],
@@ -2988,6 +3094,18 @@
       "小池百合子"
     ],
     "organizations": []
+  },
+  {
+    "date": "2017-09-14",
+    "slug": "osaka-pref-kannou-ishin-ippan-shitsumon-neta",
+    "title": "大阪府環境農林水産部が9月議会で一般質問をする維新府議7人のために部長指示で「維新一般質問の売るネタ」を集めた",
+    "people": [
+      "松井一郎",
+      "大石あきこ"
+    ],
+    "organizations": [
+      "大阪府"
+    ]
   },
   {
     "date": "2017-09-28",
@@ -3237,6 +3355,16 @@
     ]
   },
   {
+    "date": "2018-04",
+    "slug": "kato-katsunobu-nomura-karoushi-answer-contradiction",
+    "title": "加藤勝信が厚労相として野村不動産社員の過労自殺の労災認定を報道まで知らなかったと国会で答弁したが開示文書と矛盾していた",
+    "people": [
+      "加藤勝信",
+      "山井和則"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2018-04-10",
     "slug": "zuckerberg-cambridge-analytica-testimony",
     "title": "マーク・ザッカーバーグがケンブリッジ・アナリティカの個人情報不正取得問題で米議会に証言し謝罪した",
@@ -3483,6 +3611,16 @@
   },
   {
     "date": "2018-11-13",
+    "slug": "katayama-satsuki-2018-report-corrections",
+    "title": "片山さつき（自民）が地方創生相就任後の1カ月で政治資金収支報告書を3回訂正し収入の記載漏れ34件計450万円を追加した",
+    "people": [
+      "片山さつき",
+      "小池晃"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2018-11-13",
     "slug": "okazawa-ryuichi-shogai",
     "title": "岡沢龍一（維新・大阪府議）が弟に灰皿を投げつけ傷害容疑で書類送検された",
     "people": [
@@ -3509,6 +3647,18 @@
     "organizations": []
   },
   {
+    "date": "2018-11-29",
+    "slug": "cabinet-office-pfi-veolia-secondee",
+    "title": "内閣府の民営化推進室が水道法改正案の審議中に水道大手ヴェオリアの日本法人からの出向職員を勤務させていた",
+    "people": [
+      "安倍晋三",
+      "福島瑞穂"
+    ],
+    "organizations": [
+      "内閣府"
+    ]
+  },
+  {
     "date": "2018-12-06",
     "slug": "us-marines-kochi-kc130-fa18-midair-collision",
     "title": "米海兵隊のFA18とKC130が高知沖で空中給油中に接触し墜落した",
@@ -3520,7 +3670,7 @@
   {
     "date": "2018-12-16",
     "slug": "tarutani-spousal-assault-arrest",
-    "title": "樽谷彰人（維新・兵庫県議）が配偶者への傷害容疑で逮捕され県議会から辞職勧告決議を受けた",
+    "title": "樽谷彰人（兵庫県議、以前に維新所属）が配偶者への傷害容疑で逮捕され県議会から辞職勧告決議を受けた",
     "people": [
       "樽谷彰人"
     ],
@@ -4833,20 +4983,20 @@
     "organizations": []
   },
   {
+    "date": "2020-12-03",
+    "slug": "nakatsugawa-drunk-hit-and-run",
+    "title": "中津川将照（維新・江戸川区議）がひき逃げ事件で書類送検された",
+    "people": [
+      "中津川将照"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2020-12-15",
     "slug": "tokashiki-naomi-fundraiser-during-covid-hospitalization",
     "title": "渡嘉敷奈緒美が新型コロナ感染で入院中に厚生労働委員長として政治資金パーティーを開催した",
     "people": [
       "渡嘉敷奈緒美"
-    ],
-    "organizations": []
-  },
-  {
-    "date": "2020-12-16",
-    "slug": "nakatsugawa-drunk-hit-and-run",
-    "title": "中津川将照（維新・江戸川区議）が飲酒ひき逃げ事件で書類送検された",
-    "people": [
-      "中津川将照"
     ],
     "organizations": []
   },
@@ -5206,7 +5356,7 @@
   {
     "date": "2021-05-11",
     "slug": "osaka-hokenjo-panic-dai4ha",
-    "title": "大阪府の保健所職員が第4波でパンク状態となり自宅療養者への連絡が遅延し死者が出た",
+    "title": "大阪市保健所が第4波でパンク状態となり自宅療養者への連絡が遅延し死者が出た",
     "people": [
       "松井一郎"
     ],
@@ -5592,6 +5742,15 @@
     "title": "麻生太郎が温暖化のおかげで北海道の米がうまくなったと発言した",
     "people": [
       "麻生太郎"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2021-10-29",
+    "slug": "takaichi-sanae-tenno-gomeiwaku-ouen-enzetsu",
+    "title": "高市早苗が衆院選の応援演説で副大臣の田中英之が落選すると「天皇陛下にもご迷惑がかかります」と述べた",
+    "people": [
+      "高市早苗"
     ],
     "organizations": []
   },
@@ -6075,6 +6234,17 @@
     "title": "石井章（維新）が参院選栃木選挙区の党新人の事務所開きで「顔で選んでくれれば1番を取るのは決まっている」と候補予定者の容姿を持ち出した",
     "people": [
       "石井章"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2022-05-16",
+    "slug": "hirai-takuya-peace-road-kagawa",
+    "title": "平井卓也（自民）が旧統一教会の関連団体が主催する「ピースロード2022イン香川」の実行委員長を務めた",
+    "people": [
+      "平井卓也",
+      "樫昭二",
+      "秋山時貞"
     ],
     "organizations": []
   },
@@ -6934,15 +7104,44 @@
     "organizations": []
   },
   {
+    "date": "2022-12-30",
+    "slug": "kishida-shotaro-kotei-bonenkai",
+    "title": "岸田翔太郎（首相秘書官）が首相公邸の公的スペースで親族と忘年会を開き閣僚の記念撮影を模した写真を撮った",
+    "people": [
+      "岸田翔太郎",
+      "岸田文雄"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2023",
     "slug": "koike-projection-mapping-dentsu",
     "title": "小池百合子知事のもとで東京都が都庁プロジェクションマッピング事業を指名停止中の電通グループ等に発注した",
     "people": [
-      "小池百合子"
+      "小池百合子",
+      "池川友一"
     ],
     "organizations": [
       "電通"
     ]
+  },
+  {
+    "date": "2023",
+    "slug": "mori-ai-unreported-donations-2023",
+    "title": "森愛（都議）が代表を務める政治団体が共産党と立憲民主党から受けた寄付金計260万円を政治資金収支報告書に記載していなかった",
+    "people": [
+      "森愛"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2023-01",
+    "slug": "kishida-shotaro-official-car-sightseeing",
+    "title": "岸田翔太郎（首相秘書官）が首相の欧米歴訪に同行した際に大使館の公用車でパリやロンドンの観光地を回り買い物をした",
+    "people": [
+      "岸田翔太郎"
+    ],
+    "organizations": []
   },
   {
     "date": "2023-01-04",
@@ -6995,6 +7194,16 @@
     "title": "渡辺昇（愛知県議）が同性婚への差別投稿の謝罪後に再びFacebookに「同性婚が気持ち悪いと言って何がいけないんですか」と書き込んだ",
     "people": [
       "渡辺昇"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2023-02",
+    "slug": "taira-masaaki-fraud-company-donation",
+    "title": "平将明（自民）の党支部が11億円を金融機関から詐取した企業から2011年から2023年まで計288万円超の献金を受けていた",
+    "people": [
+      "平将明",
+      "上脇博之"
     ],
     "organizations": []
   },
@@ -7303,6 +7512,15 @@
     "organizations": []
   },
   {
+    "date": "2023-05-03",
+    "slug": "tamaki-yuichiro-sakurai-yoshiko-nippon-danji",
+    "title": "玉木雄一郎が改憲派の公開憲法フォーラムで「少しは櫻井よしこ先生に日本男児と認めていただけるかな」と述べ憲法改正に積極的に取り組むと表明した",
+    "people": [
+      "玉木雄一郎"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2023-05-12",
     "slug": "jimin-lgbt-bill-shusei",
     "title": "自由民主党がLGBT理解増進法案の「差別は許されない」を「不当な差別はあってはならない」に、「性自認」を「性同一性」に修正した",
@@ -7365,6 +7583,17 @@
       "猪瀬直樹"
     ],
     "organizations": []
+  },
+  {
+    "date": "2023-06-06",
+    "slug": "baba-nobuyuki-rikken-tatakitsubusu",
+    "title": "馬場伸幸が次期衆院選について「立憲民主党を、まずたたき潰す。本当に国家国民のためにこの方々は必要なのか」と党の会合で品のない発言をした",
+    "people": [
+      "馬場伸幸"
+    ],
+    "organizations": [
+      "立憲民主党"
+    ]
   },
   {
     "date": "2023-06-06",
@@ -7628,6 +7857,20 @@
       "佐藤恵理子"
     ],
     "organizations": []
+  },
+  {
+    "date": "2023-07-23",
+    "slug": "baba-nobuyuki-kyosanto-nakunattara-ii",
+    "title": "馬場伸幸が「共産党は日本からなくなったらいい政党」と述べ立憲民主党を「いらっしゃっても、日本は何も良くならない」とネット番組で侮辱した",
+    "people": [
+      "馬場伸幸",
+      "小池晃",
+      "岡田克也"
+    ],
+    "organizations": [
+      "日本共産党",
+      "立憲民主党"
+    ]
   },
   {
     "date": "2023-07-23",
@@ -10008,6 +10251,19 @@
     "organizations": []
   },
   {
+    "date": "2024-04-19",
+    "slug": "inomoto-tomoaki-hyogo-private-info-leak",
+    "title": "井ノ本知明（兵庫県総務部長）が告発文書を作成した元西播磨県民局長の公用パソコン内の私的情報を県議3人に漏らした",
+    "people": [
+      "井ノ本知明",
+      "片山安孝",
+      "斎藤元彦",
+      "長瀬猛",
+      "上脇博之"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2024-04-23",
     "slug": "miyazawa-hiroyuki-papakatsu-resignation",
     "title": "宮沢博行（自民）が緊急事態宣言下に金銭援助を伴って28歳女性と同棲していたと報じられ議員辞職した",
@@ -10156,6 +10412,15 @@
     "title": "津田ひとみが親睦会で泥酔し自転車で帰宅途中に転倒して救急搬送され維新を離党した",
     "people": [
       "津田ひとみ"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2024-05-23",
+    "slug": "hirai-takuya-privacy-commission-split",
+    "title": "平井卓也（自民）が個人情報保護法の見直しで業界団体とほぼ同じ要求を並べた提言をまとめ個人情報保護委員会の権限分離を提案した",
+    "people": [
+      "平井卓也"
     ],
     "organizations": []
   },
@@ -10616,7 +10881,8 @@
     "slug": "ohira-masahiro-seigan-jisaku-jien",
     "title": "大平真弘（維新・千葉市議）が市民の名を無断で使って請願書を自作自演し市議会に提出した",
     "people": [
-      "大平真弘"
+      "大平真弘",
+      "桜井崇"
     ],
     "organizations": []
   },
@@ -10684,6 +10950,16 @@
     "organizations": []
   },
   {
+    "date": "2024-10-13",
+    "slug": "sasagawa-hiroyoshi-government-contractor-donation-2024-election",
+    "title": "笹川博義の自民党支部が2024年衆院選の直前に国交省の事業を請け負う企業から10万円の献金を受けた",
+    "people": [
+      "笹川博義",
+      "上脇博之"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2024-10-15",
     "slug": "fujii-hisayuki-poster-fee-campaigning-city-councilor-2024",
     "title": "藤井比早之（自民）が2024年衆院選の公示日に出陣式に参加した地元市議へポスター貼りの労務者報酬を支払っていた",
@@ -10702,11 +10978,32 @@
     "organizations": []
   },
   {
+    "date": "2024-10-18",
+    "slug": "ibayashi-tatsunori-government-contractor-donation-2024-election",
+    "title": "井林辰憲の自民党支部が2024年衆院選の期間中に国交省の事業を請け負う運送会社から30万円の献金を受けた",
+    "people": [
+      "井林辰憲",
+      "上脇博之"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2024-10-19",
     "slug": "musk-pennsylvania-million-dollar-giveaway",
     "title": "イーロン・マスクがペンシルベニア州で有権者に100万ドル抽選配布し選挙法違反を指摘された",
     "people": [
       "イーロン・マスク"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2024-10-20",
+    "slug": "koizumi-shinjiro-government-contractor-donation-2024-election",
+    "title": "小泉進次郎の自民党支部が2024年衆院選の期間中に国交省の事業を請け負う自動車販売会社から30万円の献金を受けた",
+    "people": [
+      "小泉進次郎",
+      "山添拓",
+      "上脇博之"
     ],
     "organizations": []
   },
@@ -10785,6 +11082,16 @@
     "organizations": []
   },
   {
+    "date": "2024-10-31",
+    "slug": "masuyama-makoto-hyakujoi-onsei-tachibana-teikyo",
+    "title": "増山誠（維新・兵庫県議）が百条委員会の秘密会の音声データを兵庫県知事選の告示日に立花孝志に渡した",
+    "people": [
+      "増山誠",
+      "立花孝志"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2024-11",
     "slug": "kanagawa-police-sagamihara-minami-theft-from-caller",
     "title": "神奈川県警相模原南署の巡査部長が110番通報で駆け付けた70代女性宅から2度にわたり現金計16万円余りを盗んだ",
@@ -10831,6 +11138,27 @@
     "people": [
       "立花孝志",
       "竹内英明"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2024-11-01",
+    "slug": "kishiguchi-minoru-kuromaku-bunsho-tachibana-teikyo",
+    "title": "岸口実（維新・兵庫県議）が竹内英明らを斎藤元彦失職の「黒幕」と名指しした出所不明の文書を立花孝志に渡す場に同席した",
+    "people": [
+      "岸口実",
+      "立花孝志",
+      "竹内英明"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2024-11-01",
+    "slug": "shirai-takaaki-tachibana-denwa",
+    "title": "白井孝明（維新・兵庫県議）が斎藤元彦をめぐる「正しい情報」を立花孝志に伝えようと電話番号を渡し連絡を取った",
+    "people": [
+      "白井孝明",
+      "立花孝志"
     ],
     "organizations": []
   },
@@ -11383,6 +11711,15 @@
     "organizations": []
   },
   {
+    "date": "2025-03-09",
+    "slug": "sugita-mio-jinken-shinpan-denial",
+    "title": "杉田水脈（自民）が法務局から人権侵犯を認定されたにもかかわらず「人権侵犯の認定は受けておりません」と述べた",
+    "people": [
+      "杉田水脈"
+    ],
+    "organizations": []
+  },
+  {
     "date": "2025-03-10",
     "slug": "musk-x-massive-global-outage-2025-03",
     "title": "イーロン・マスク傘下のXで大規模障害が発生し世界中でユーザーがアクセス不能になった",
@@ -11651,6 +11988,15 @@
   },
   {
     "date": "2025-05-01",
+    "slug": "cool-japan-fund-server-intrusion-2025",
+    "title": "クールジャパン機構がネットワーク機器経由でサーバに侵入され投資先の役職員らの個人情報約1200件が流出したおそれが生じた",
+    "people": [],
+    "organizations": [
+      "クールジャパン機構"
+    ]
+  },
+  {
+    "date": "2025-05-01",
     "slug": "yoneyama-ryuichi-nichidai-hojokin-teishi-datou-toukou",
     "title": "米山隆一（立憲）がReHacQで討論した西田亮介教授の所属する日本大学について「補助金の停止は極めて妥当」と投稿し後に削除した",
     "people": [
@@ -11797,6 +12143,15 @@
     "title": "玉木雄一郎が備蓄米を「動物の餌」と発言し批判を受け陳謝した",
     "people": [
       "玉木雄一郎"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2025-06-02",
+    "slug": "anno-takahiro-mochizuki-hiromu-shizuoka-candidate",
+    "title": "安野貴博がチームみらいの参院静岡選挙区候補として弁護士会の戒告処分を受けていた望月宣武の擁立を発表した",
+    "people": [
+      "安野貴博"
     ],
     "organizations": []
   },
@@ -12013,6 +12368,15 @@
   },
   {
     "date": "2025-07-03",
+    "slug": "izumi-fusaho-koenkai-unreported-donation-2025",
+    "title": "泉房穂の後援会が日本弁護士政治連盟から受けた寄付10万円を政治資金収支報告書に記載していなかった",
+    "people": [
+      "泉房穂"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2025-07-03",
     "slug": "tachibana-miyagi-poster-ishigaki-meiyokison",
     "title": "立花孝志が参院選で石垣のり子への中傷ポスターを掲示し宮城県警に名誉毀損で書類送検された",
     "people": [
@@ -12075,6 +12439,15 @@
     "title": "有本香（保守）が川口市の街頭演説で「一部の外国人による治安を乱す行為、女性に対する性的暴力が顕在化している」と述べた",
     "people": [
       "有本香"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2025-07-09",
+    "slug": "kamiya-sohei-wife-company-political-funds",
+    "title": "神谷宗幣の参政党が神谷の妻が代表の会社に映画製作費などを政治資金から支出し神谷本人にも講師料を支払っていた",
+    "people": [
+      "神谷宗幣"
     ],
     "organizations": []
   },
@@ -12742,6 +13115,17 @@
     "organizations": []
   },
   {
+    "date": "2025-10-15",
+    "slug": "ldp-nhk-party-saito-kenichiro-kaiha",
+    "title": "自民党が立花孝志の率いるNHK党の斉藤健一郎と参院会派を結成し高市早苗は「無所属の斉藤氏と統一会派を組んでいる」と答弁した",
+    "people": [
+      "高市早苗"
+    ],
+    "organizations": [
+      "自由民主党"
+    ]
+  },
+  {
     "date": "2025-10-20",
     "slug": "ldp-ishin-coalition-agreement-donations-seat-cut",
     "title": "高市早苗と吉村洋文が連立政権合意書で企業・団体献金の結論を先送りし衆院議員定数の1割削減を盛り込んだ",
@@ -13106,6 +13490,15 @@
   },
   {
     "date": "2025-12-01",
+    "slug": "katayama-satsuki-finance-minister-party-financial-firms",
+    "title": "片山さつき（自民）が財務相在任中に収入3784万円の政治資金パーティーを開き監督下の金融関係企業43社にパーティー券を販売していた",
+    "people": [
+      "片山さつき"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2025-12-01",
     "slug": "takaichi-just-shut-up-invest",
     "title": "高市早苗が投資イベントで海外投資家に英語で「黙って全部オレに投資しろ」と述べた",
     "people": [
@@ -13296,6 +13689,15 @@
     "organizations": [
       "熊本日日新聞"
     ]
+  },
+  {
+    "date": "2025-12-23",
+    "slug": "takaichi-sanae-keisen-noryoku",
+    "title": "高市早苗が安保3文書の前倒し改定を説明する講演で日本が紛争に巻き込まれた場合に備え「継戦能力を高めていかなければならない」と述べた",
+    "people": [
+      "高市早苗"
+    ],
+    "organizations": []
   },
   {
     "date": "2025-12-26",
@@ -13526,6 +13928,24 @@
     "organizations": [
       "朝日新聞"
     ]
+  },
+  {
+    "date": "2026-01-24",
+    "slug": "kono-taro-refugee-application-post",
+    "title": "河野太郎（自民）が日本上陸後の難民申請を認めなければ偽装難民を防げるとXに投稿した",
+    "people": [
+      "河野太郎"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2026-01-25",
+    "slug": "kudo-satoko-sweden-prisoners-98-percent",
+    "title": "工藤聖子（参政）がスウェーデンの刑務所の囚人の98%が移民だと事実と異なる投稿をした",
+    "people": [
+      "工藤聖子"
+    ],
+    "organizations": []
   },
   {
     "date": "2026-01-26",
@@ -13776,6 +14196,25 @@
   },
   {
     "date": "2026-02-04",
+    "slug": "aso-taro-yarikaesu-kokuminteki-goi",
+    "title": "麻生太郎が衆院選の街頭演説で「いざとなったらやり返すという国民的合意も必要だ」と述べた",
+    "people": [
+      "麻生太郎"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2026-02-04",
+    "slug": "takaichi-sanae-rare-earth-no-worries",
+    "title": "高市早苗が南鳥島沖でレアアース泥の試験的な引き揚げに成功したことを根拠に日本は「これからレアアースには困らない」と街頭演説で述べた",
+    "people": [
+      "高市早苗",
+      "佐藤啓"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2026-02-04",
     "slug": "takaichi-unification-church-greeting-letter",
     "title": "高市早苗が統一教会関連団体に挨拶状を送っていた",
     "people": [
@@ -13948,6 +14387,7 @@
       "服部誠太郎"
     ],
     "organizations": [
+      "福岡県",
       "自由民主党"
     ]
   },
@@ -14117,7 +14557,8 @@
     "title": "高市早苗の事務所がパーティー券購入を寄付と付け替え所得税控除書類を発行していた疑惑が報じられた",
     "people": [
       "高市早苗",
-      "上脇博之"
+      "上脇博之",
+      "辰巳孝太郎"
     ],
     "organizations": []
   },
@@ -14677,6 +15118,16 @@
     "title": "江藤隆之（桃山学院大教授）が国旗損壊罪法案は現代刑法学に逆行すると指摘した",
     "people": [
       "江藤隆之"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2026-05-24",
+    "slug": "koizumi-koichi-niigata-katayama-fabricated-quote",
+    "title": "古泉幸一（自民・新潟市議）が新潟県知事選の応援演説で片山さつきが「新潟には予算をつけやすい」と言ったと作り話をして投票を呼び掛けた",
+    "people": [
+      "古泉幸一",
+      "片山さつき"
     ],
     "organizations": []
   },
@@ -16170,8 +16621,11 @@
     "date": "2026-07-28",
     "slug": "fukuoka-prefecture-question-leak-to-ldp",
     "title": "福岡県職員が野党会派の質問案を自民会派に無断で横流ししていた",
-    "people": [],
+    "people": [
+      "服部誠太郎"
+    ],
     "organizations": [
+      "福岡県",
       "自由民主党"
     ]
   },
@@ -16436,6 +16890,15 @@
     "title": "高市早苗が終戦の日に靖国神社へ自民党総裁として私費で玉串料を奉納した",
     "people": [
       "高市早苗"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2026-08-17",
+    "slug": "kihara-minoru-kimitsuhi-first-monday",
+    "title": "木原稔（自民）が官房長官として高市内閣の発足から2026年6月までに官房機密費8億5500万円超を支出し毎月第1月曜に政策推進費を定期的に引き出していた",
+    "people": [
+      "木原稔"
     ],
     "organizations": []
   },
@@ -16903,6 +17366,15 @@
     "people": [
       "高市早苗",
       "簗和生"
+    ],
+    "organizations": []
+  },
+  {
+    "date": "2026-10-08",
+    "slug": "tamaki-yuichiro-kenpo-hatsugi-daihyo-shitsumon",
+    "title": "玉木雄一郎が衆院本会議の代表質問で来年2月の自民党党大会までに憲法改正発議のめどを立てるため9条改正についての与党内の意見の整理を求めた",
+    "people": [
+      "玉木雄一郎"
     ],
     "organizations": []
   },
@@ -17394,6 +17866,20 @@
   },
   {
     "date": "2026-11-09",
+    "slug": "aso-concrete-jis-nonconforming-ready-mixed-concrete",
+    "title": "麻生コンクリート工業が配合計画と異なるセメントを混ぜた生コンを約190の現場に出荷し記録を改ざんして隠蔽していた",
+    "people": [
+      "麻生太郎",
+      "神谷裕",
+      "近藤和也",
+      "蓮舫"
+    ],
+    "organizations": [
+      "麻生コンクリート工業"
+    ]
+  },
+  {
+    "date": "2026-11-09",
     "slug": "harasawa-atsumi-jimin-party-after-ippan-shitsumon-uchikiri",
     "title": "原澤敦美（横浜市長）が体調不良で市会の一般質問を打ち切った4日後に自民党横浜市連のパーティーに出席した",
     "people": [
@@ -17426,6 +17912,17 @@
   },
   {
     "date": "2026-11-10",
+    "slug": "aso-concrete-inquiry-desk-former-plant-managers",
+    "title": "麻生コンクリート工業が不正生コンの問い合わせ窓口の担当者に不正当時の工場責任者と品質管理責任者を充てた",
+    "people": [
+      "蓮舫"
+    ],
+    "organizations": [
+      "麻生コンクリート工業"
+    ]
+  },
+  {
+    "date": "2026-11-10",
     "slug": "koizumi-shinjiro-mcv-naha-before-governor-briefing",
     "title": "小泉進次郎が古謝玄太知事への説明前に16式機動戦闘車を那覇駐屯地に搬入し理由を「部隊運用の保全」と説明した",
     "people": [
@@ -17442,6 +17939,17 @@
       "阿部圭史"
     ],
     "organizations": []
+  },
+  {
+    "date": "2026-11-12",
+    "slug": "aso-concrete-water-pollution-act-unfiled",
+    "title": "麻生コンクリート工業が水質汚濁防止法で必要な生コン製造施設の廃止・新設の届出をしないまま工場を操業していた",
+    "people": [
+      "近藤和也"
+    ],
+    "organizations": [
+      "麻生コンクリート工業"
+    ]
   },
   {
     "date": "2026-11-12",
@@ -17522,6 +18030,15 @@
     "organizations": [
       "自由民主党"
     ]
+  },
+  {
+    "date": "2026-11-19",
+    "slug": "hosokawa-morihiro-teisu-sakugen-imi-fumei",
+    "title": "細川護熙が比例区のみで31議席を削る衆院定数削減を「立法事実は全くない。非常に唐突で意味不明だ」と批判した",
+    "people": [
+      "細川護熙"
+    ],
+    "organizations": []
   },
   {
     "date": "2026-11-19",
@@ -17618,12 +18135,36 @@
     "organizations": []
   },
   {
+    "date": "2026-12-03",
+    "slug": "cool-japan-fund-540-billion-loss-abolition",
+    "title": "クールジャパン機構が累積赤字540億円を出し経産省の有識者会議が責任は経産省にあるとして速やかな廃止を求めた",
+    "people": [
+      "赤澤亮正",
+      "蓮舫"
+    ],
+    "organizations": [
+      "クールジャパン機構",
+      "経済産業省"
+    ]
+  },
+  {
     "date": "2026-12-04",
     "slug": "fukuoka-kengikai-kaigai-shisatsu-koubunsho",
     "title": "福岡県議会の海外視察で蔵内勇夫（自民・福岡県議）らの基準を超える宿泊費を隠すため議会事務局が旅行業者に請求書を水増しさせていた",
     "people": [
       "蔵内勇夫",
       "香原勝司"
+    ],
+    "organizations": [
+      "福岡県"
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "slug": "koike-yuriko-bakurocho-konichi-eiga",
+    "title": "小池百合子が中国籍の男が逮捕された駅ホームの突き落とし事件を巡り「かの国では朝から晩まで抗日映画をやっている」と容疑者の国籍に結びつけた",
+    "people": [
+      "小池百合子"
     ],
     "organizations": []
   },
